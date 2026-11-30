@@ -7,6 +7,13 @@
   const panels = Array.from(document.querySelectorAll('.panel'));
   if (panels.length < 2) return;
 
+  // เปิด/รีเฟรชหน้าเว็บ → เริ่มที่ส่วนแรกเสมอ (ไม่ให้เบราว์เซอร์กระโดดกลับไปตำแหน่งเดิม)
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  if (!location.hash) {
+    window.scrollTo(0, 0);
+    window.addEventListener('load', () => window.scrollTo(0, 0));
+  }
+
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const mq = window.matchMedia('(min-width: 901px)');
 
