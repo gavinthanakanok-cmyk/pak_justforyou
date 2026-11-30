@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>พรรคก้าวใหม่ — สมาชิก</title>
+  <meta name="description" content="พบกับทีมงานพรรคก้าวใหม่ ผู้สมัครประธานนักเรียนและทีมงานทุกคน" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Press+Start+2P&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=pol34" />
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__logo">ก</span>
+        <span>
+          <span class="brand__name">พรรคก้าวใหม่</span><br />
+          <span class="brand__tag">เบอร์ 1 · เลือกตั้งประธานนักเรียน</span>
+        </span>
+      </a>
+      <button class="nav__toggle" aria-label="เปิดเมนู"><span></span><span></span><span></span></button>
+      <ul class="nav__links">
+        <li><a href="index.html">หน้าหลัก</a></li>
+        <li><a href="members.html" class="active">สมาชิก</a></li>
+        <li><a href="policies.html">นโยบาย</a></li>
+        <li><a href="news.html">ข่าวสาร</a></li>
+        <li><a href="policies.html" class="btn btn--primary" style="color:#fff;">เลือกเบอร์ 1</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ===== Page header ===== -->
+  <section class="pagehead">
+    <span class="section__wm" aria-hidden="true">ทีมงาน</span>
+    <div class="container">
+      <div class="crumbs">หน้าหลัก / สมาชิก</div>
+      <h1>ทีมงานของเรา</h1>
+      <p>ทีมผู้สมัคร 11 คน + สมาชิกพรรคที่อาสาลงมือทำจริงเพื่อโรงเรียนของเรา</p>
+    </div>
+  </section>
+
+  <!-- ===== ผู้สมัครหลัก ===== -->
+  <section class="section section--warm">
+    <div class="container">
+      <div class="section__head">
+        <span class="kicker">ทีมงานของเรา</span>
+        <h2>คณะกรรมการบริหาร</h2>
+        <p>ประธาน · รองประธาน 2 คน · เลขานุการ · เหรัญญิก</p>
+      </div>
+
+      <p style="text-align:center;color:var(--ink-soft);margin:-24px auto 36px;max-width:46ch;">
+        แตะที่รูปสมาชิกเพื่อเปิดการ์ดประวัติแบบพอร์ตโฟลิโอ
+      </p>
+      <div class="people" id="leadList"><!-- สร้างจาก js/members-data.js --></div>
+    </div>
+  </section>
+
+  <!-- ===== ทีมงาน ===== -->
+  <section class="section section--warm">
+    <div class="container">
+      <div class="section__head">
+        <span class="kicker">หัวหน้าฝ่าย</span>
+        <h2>หัวหน้าฝ่าย</h2>
+        <p>กิจกรรม · ปฏิคม · ประชาสัมพันธ์ · พัสดุ · มีเดีย · ศิลป์</p>
+      </div>
+
+      <div class="people" id="supportList"><!-- สร้างจาก js/members-data.js --></div>
+    </div>
+  </section>
+
+  <!-- ===== สมาชิกพรรค ===== -->
+  <section class="section section--warm">
+    <div class="container">
+      <div class="section__head">
+        <span class="kicker">สมาชิกพรรค</span>
+        <h2>สมาชิกพรรค</h2>
+        <p>สมาชิกพรรคก้าวใหม่ที่ร่วมลงแรงขับเคลื่อนนโยบายไปด้วยกัน</p>
+      </div>
+
+      <div class="people" id="partyList"><!-- สร้างจาก js/members-data.js --></div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">
+            <span class="brand__logo">ก</span>
+            <span class="brand__name" style="color:#fff;">พรรคก้าวใหม่</span>
+          </div>
+          <p>เลือกตั้งประธานนักเรียน · โรงเรียนของเรา</p>
+          <p style="margin-top:10px;">ติดตามเรา:
+            <a href="#" style="display:inline;">Instagram</a> ·
+            <a href="#" style="display:inline;">Facebook</a> ·
+            <a href="#" style="display:inline;">TikTok</a>
+          </p>
+        </div>
+        <div>
+          <h4>เมนู</h4>
+          <a href="index.html">หน้าหลัก</a>
+          <a href="members.html">สมาชิก</a>
+          <a href="policies.html">นโยบาย</a>
+        </div>
+        <div class="footer__btns">
+          <h4>ร่วมกับเรา</h4>
+          <a href="policies.html" class="btn btn--primary">ดูนโยบายของเรา</a>
+          <a href="members.html" class="btn btn--ghost" style="color:#fff;border-color:#fff;">รู้จักทีมงาน</a>
+        </div>
+      </div>
+      <div class="footer__bottom">© 2569 พรรคก้าวใหม่ · จัดทำเพื่อการเลือกตั้งประธานนักเรียน โรงเรียนของเรา</div>
+    </div>
+  </footer>
+
+  <!-- ===== Pop-up ประวัติสมาชิก (พอร์ตโฟลิโอ) ===== -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__box" role="dialog" aria-modal="true">
+      <button class="modal__close" data-close aria-label="ปิด">✕</button>
+      <div class="modal__body" id="modalBody"><!-- สร้างจาก JS --></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/members-data.js?v=4"></script>
+  <script>
+    // ---- รูป: ใช้รูปจริงถ้ามี photo, ไม่งั้นใช้ตัวอักษร initial ----
+    //   pos = จุดโฟกัสของรูป (รับค่าแยกได้ระหว่างการ์ด กับ pop-up)
+    const photoHTML = (m, pos) => m.photo
+      ? `<img src="${m.photo}" alt="${m.name}" style="object-position:${pos || m.pos || 'center'}">`
+      : m.initial;
+
+    // ---- สร้างการ์ดสมาชิก (คลิกที่รูปเพื่อเปิด pop-up) ----
+    // แต่ละคนมีสี accent ของตัวเอง (จับคู่กับรูป) แต่สีหลักของเว็บยังเป็นส้ม
+    const cardHTML = m => `
+      <article class="person ${m.lead ? 'person--lead' : ''} ${m.tbd ? 'person--tbd' : ''}" style="--acc:${m.accent || 'var(--gold)'}">
+        <button class="person__photo person__photo--btn" data-open="${m.id}" aria-label="ดูประวัติ ${m.name}">
+          ${m.id === 1 ? `<span class="person__no">เบอร์ 1</span>` : ''}
+          ${photoHTML(m)}
+          <span class="person__ready">${m.tbd ? 'เร็ว ๆ นี้' : 'ดูข้อมูล'}</span>
+        </button>
+        <div class="person__body">
+          <div class="person__name">${m.name}</div>
+          <span class="person__role">${m.class} · ${m.role}</span>
+          <p class="person__bio">${m.bio}</p>
+          ${m.tbd ? '' : `<div class="person__meta"><span><b>รหัส:</b> ${m.grade}</span></div>`}
+        </div>
+      </article>`;
+
+    document.getElementById('leadList').innerHTML    = MEMBERS.filter(m => m.lead).map(cardHTML).join('');
+    document.getElementById('supportList').innerHTML = MEMBERS.filter(m => !m.lead && !m.member).map(cardHTML).join('');
+    document.getElementById('partyList').innerHTML   = MEMBERS.filter(m => m.member).map(cardHTML).join('');
+
+    // ---- เนื้อหา pop-up (พอร์ตโฟลิโอ รูปอยู่ตรงกลาง) ----
+    const modal = document.getElementById('modal');
+    const modalBody = document.getElementById('modalBody');
+
+    function openModal(id) {
+      const m = MEMBERS.find(x => x.id === id);
+      if (!m) return;
+      modalBody.innerHTML = `
+        <div class="pf" style="--acc:${m.accent || 'var(--gold)'}">
+          <div class="pf__photo ${m.lead ? 'pf__photo--lead' : ''}">${photoHTML(m, m.posModal || 'center 15%')}</div>
+          <div class="pf__class">${m.class}</div>
+          <h3 class="pf__name">${m.name}</h3>
+          <div class="pf__role">${m.role}</div>
+          ${m.quote ? `<p class="pf__quote">“${m.quote}”</p>` : ''}
+
+          <div class="pf__body">
+            <h4>เกี่ยวกับ</h4>
+            <p class="pf__bio">${m.about
+              ? m.about.replace(/\n/g, '<br>')
+              : `<span class="pf__placeholder">(ยังไม่มีประวัติ — เขียนแนะนำตัวตรงนี้ได้เลยที่ไฟล์ js/members-data.js ช่อง about)</span>`}</p>
+            ${m.tbd ? '' : `<div class="pf__info"><span><b>รหัส</b></span><span>${m.grade}</span></div>`}
+            ${m.skills && m.skills.length ? `
+              <h4 style="margin-top:18px">ความถนัด</h4>
+              <div class="policy__tags">
+                ${m.skills.map(s => `<span class="tag">${s}</span>`).join('')}
+              </div>` : ''}
+          </div>
+        </div>`;
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeModal() {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('click', e => {
+      const opener = e.target.closest('[data-open]');
+      if (opener) { openModal(parseInt(opener.dataset.open, 10)); return; }
+      if (e.target.closest('[data-close]')) closeModal();
+    });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+  </script>
+  <script src="js/anim.js?v=pol8"></script>
+</body>
+</html>

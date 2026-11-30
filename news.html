@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>พรรคก้าวใหม่ — ข่าวสาร</title>
+  <meta name="description" content="ข่าวสารและความเคลื่อนไหวของพรรคก้าวใหม่ เลือกตั้งประธานนักเรียน" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Press+Start+2P&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=pol34" />
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__logo">ก</span>
+        <span>
+          <span class="brand__name">พรรคก้าวใหม่</span><br />
+          <span class="brand__tag">เบอร์ 1 · เลือกตั้งประธานนักเรียน</span>
+        </span>
+      </a>
+      <button class="nav__toggle" aria-label="เปิดเมนู"><span></span><span></span><span></span></button>
+      <ul class="nav__links">
+        <li><a href="index.html">หน้าหลัก</a></li>
+        <li><a href="members.html">สมาชิก</a></li>
+        <li><a href="policies.html">นโยบาย</a></li>
+        <li><a href="news.html" class="active">ข่าวสาร</a></li>
+        <li><a href="policies.html" class="btn btn--primary" style="color:#fff;">เลือกเบอร์ 1</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ===== Page header ===== -->
+  <section class="pagehead">
+    <span class="section__wm" aria-hidden="true">ข่าวสาร</span>
+    <div class="container">
+      <div class="crumbs" id="crumbs">หน้าหลัก / ข่าวสาร</div>
+      <span class="ncat" id="phCat"></span>
+      <h1 id="phTitle">ข่าวสาร</h1>
+      <p id="phMeta"></p>
+    </div>
+  </section>
+
+  <!-- ===== เนื้อหา (สร้างจาก JS) ===== -->
+  <section class="section section--warm">
+    <div class="container" id="newsBody"><!-- สร้างจาก js/news-data.js --></div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">
+            <span class="brand__logo">ก</span>
+            <span class="brand__name" style="color:#fff;">พรรคก้าวใหม่</span>
+          </div>
+          <p>เลือกตั้งประธานนักเรียน · โรงเรียนของเรา</p>
+          <p style="margin-top:10px;">ติดตามเรา:
+            <a href="#" style="display:inline;">Instagram</a> ·
+            <a href="#" style="display:inline;">Facebook</a> ·
+            <a href="#" style="display:inline;">TikTok</a>
+          </p>
+        </div>
+        <div>
+          <h4>เมนู</h4>
+          <a href="index.html">หน้าหลัก</a>
+          <a href="members.html">สมาชิก</a>
+          <a href="policies.html">นโยบาย</a>
+          <a href="news.html">ข่าวสาร</a>
+        </div>
+        <div class="footer__btns">
+          <h4>ร่วมกับเรา</h4>
+          <a href="policies.html" class="btn btn--primary">ดูนโยบายของเรา</a>
+          <a href="members.html" class="btn btn--ghost" style="color:#fff;border-color:#fff;">รู้จักทีมงาน</a>
+        </div>
+      </div>
+      <div class="footer__bottom">© 2569 พรรคก้าวใหม่ · จัดทำเพื่อการเลือกตั้งประธานนักเรียน โรงเรียนของเรา</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/news-data.js?v=3"></script>
+  <script>
+    // ---- การ์ดข่าว (ใช้ทั้งกริดรวมข่าว และข่าวที่เกี่ยวข้อง) ----
+    const thumbHTML = n => n.image
+      ? `<img class="ncard__img" src="${n.image}" alt="${n.title}">`
+      : `<span class="ncard__icon">${n.icon}</span>`;
+
+    const ncardHTML = n => `
+      <a class="ncard" href="news.html?id=${n.id}">
+        <div class="ncard__thumb" style="--g:${n.color || 'var(--yellow-deep)'}">
+          <span class="ncard__date">${n.date}</span>
+          ${thumbHTML(n)}
+        </div>
+        <div class="ncard__body">
+          <span class="ncard__cat">${n.cat}</span>
+          <h3>${n.title}</h3>
+          <p>${n.short}</p>
+          <span class="ncard__more">อ่านต่อ →</span>
+        </div>
+      </a>`;
+
+    const crumbs  = document.getElementById('crumbs');
+    const phCat   = document.getElementById('phCat');
+    const phTitle = document.getElementById('phTitle');
+    const phMeta  = document.getElementById('phMeta');
+    const body    = document.getElementById('newsBody');
+
+    const id = parseInt(new URLSearchParams(location.search).get('id'), 10);
+    const news = NEWS.find(n => n.id === id);
+
+    if (news) {
+      // ---------- โหมดรายละเอียดข่าว ----------
+      document.title = `${news.title} — ข่าวสารพรรคก้าวใหม่`;
+      crumbs.innerHTML = `<a href="index.html">หน้าหลัก</a> / <a href="news.html">ข่าวสาร</a> / ${news.cat}`;
+      phCat.textContent = news.cat;
+      phTitle.textContent = news.title;
+      phMeta.textContent = `เผยแพร่ ${news.date}`;
+
+      const paragraphs = (news.body || [news.short]).map(p => `<p>${p}</p>`).join('');
+      const related = NEWS.filter(n => n.id !== news.id).slice(0, 3).map(ncardHTML).join('');
+
+      body.innerHTML = `
+        <article class="article">
+          <div class="article__cover" style="--g:${news.color || 'var(--yellow-deep)'}">
+            ${thumbHTML(news)}
+          </div>
+          <p class="article__lead">${news.short}</p>
+          <div class="article__text">${paragraphs}</div>
+          <div class="article__back">
+            <a class="btn btn--ghost" href="news.html">← ดูข่าวทั้งหมด</a>
+          </div>
+        </article>
+        <div class="article__related">
+          <h3>ข่าวอื่น ๆ</h3>
+          <div class="news-grid">${related}</div>
+        </div>`;
+    } else {
+      // ---------- โหมดรวมข่าวทั้งหมด ----------
+      phTitle.textContent = 'ข่าวสารทั้งหมด';
+      phMeta.textContent = 'อัปเดตความเคลื่อนไหวและกิจกรรมของพรรคก้าวใหม่';
+      body.innerHTML = `<div class="news-grid">${NEWS.map(ncardHTML).join('')}</div>`;
+    }
+  </script>
+  <script src="js/anim.js?v=pol34"></script>
+</body>
+</html>

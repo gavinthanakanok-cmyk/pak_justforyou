@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>พรรคก้าวใหม่ — รายละเอียดนโยบาย</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Press+Start+2P&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=pol6" />
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__logo">ก</span>
+        <span>
+          <span class="brand__name">พรรคก้าวใหม่</span><br />
+          <span class="brand__tag">เบอร์ 1 · เลือกตั้งประธานนักเรียน</span>
+        </span>
+      </a>
+      <button class="nav__toggle" aria-label="เปิดเมนู"><span></span><span></span><span></span></button>
+      <ul class="nav__links">
+        <li><a href="index.html">หน้าหลัก</a></li>
+        <li><a href="members.html">สมาชิก</a></li>
+        <li><a href="policies.html" class="active">นโยบาย</a></li>
+        <li><a href="policies.html" class="btn btn--primary">เลือกเบอร์ 1</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ===== Page header ===== -->
+  <section class="pagehead">
+    <div class="container">
+      <div class="crumbs">หน้าหลัก / นโยบาย / <span id="crumbId">รายละเอียด</span></div>
+      <h1>รายละเอียดนโยบาย</h1>
+      <p>เป้าหมาย แผนการทำงาน และกรอบเวลาของนโยบายนี้</p>
+    </div>
+  </section>
+
+  <!-- ===== เนื้อหา ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="quest" id="quest"><!-- สร้างจาก JS ตาม ?id= --></div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">
+            <span class="brand__logo">ก</span>
+            <span class="brand__name" style="color:#fff;">พรรคก้าวใหม่</span>
+          </div>
+          <p>เลือกตั้งประธานนักเรียน · โรงเรียนของเรา</p>
+          <p style="margin-top:10px;">ติดตามเรา:
+            <a href="#" style="display:inline;">Instagram</a> ·
+            <a href="#" style="display:inline;">Facebook</a> ·
+            <a href="#" style="display:inline;">TikTok</a>
+          </p>
+        </div>
+        <div>
+          <h4>เมนู</h4>
+          <a href="index.html">หน้าหลัก</a>
+          <a href="members.html">สมาชิก</a>
+          <a href="policies.html">นโยบาย</a>
+        </div>
+        <div class="footer__btns">
+          <h4>ร่วมกับเรา</h4>
+          <a href="policies.html" class="btn btn--primary">ดูนโยบายของเรา</a>
+          <a href="members.html" class="btn btn--ghost" style="color:#fff;border-color:#fff;">รู้จักทีมงาน</a>
+        </div>
+      </div>
+      <div class="footer__bottom">© 2569 พรรคก้าวใหม่ · จัดทำเพื่อการเลือกตั้งประธานนักเรียน โรงเรียนของเรา</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/policies-data.js"></script>
+  <script>
+    const params = new URLSearchParams(location.search);
+    const id  = parseInt(params.get('id'), 10);
+    const p   = POLICIES.find(x => x.id === id);
+    const box  = document.getElementById('quest');
+    const crumb = document.getElementById('crumbId');
+
+    if (!p) {
+      box.innerHTML = `
+        <div class="quest__panel" style="text-align:center">
+          <h3>404 — ไม่พบนโยบายนี้</h3>
+          <p style="color:var(--ink-soft)">ขออภัย ไม่พบนโยบายที่คุณเลือก</p>
+          <p style="margin-top:18px"><a class="btn btn--primary" href="policies.html">‹ กลับไปหน้านโยบาย</a></p>
+        </div>`;
+    } else {
+      document.title = `พรรคก้าวใหม่ — ${p.title}`;
+      crumb.textContent = `นโยบายที่ ${p.id}`;
+      const prev = POLICIES.find(x => x.id === p.id - 1);
+      const next = POLICIES.find(x => x.id === p.id + 1);
+
+      box.innerHTML = `
+        <div class="quest__top">
+          <div class="quest__badge">${p.icon}</div>
+          <div>
+            <div class="quest__lv">นโยบายที่ ${p.id} / ${POLICIES.length} · ${p.cat}</div>
+            <h2 class="quest__title">${p.title}</h2>
+          </div>
+        </div>
+
+        <p class="quest__intro">${p.intro}</p>
+
+        <div class="quest__panel">
+          <h3>สิ่งที่อยากให้เกิด</h3>
+          <ul class="quest__list">
+            ${p.goals.map(g => `<li><span>${g}</span></li>`).join('')}
+          </ul>
+        </div>
+
+        <div class="quest__panel">
+          <h3>เราจะทำยังไง</h3>
+          <ul class="quest__list quest__list--steps">
+            ${p.steps.map((st, i) => `<li><b>${i + 1}</b><span>${st}</span></li>`).join('')}
+          </ul>
+        </div>
+
+        <div class="quest__panel">
+          <h3>เสร็จเมื่อไหร่</h3>
+          <div class="quest__reward">${p.timeline}</div>
+          <div class="policy__tags" style="margin-top:16px">
+            ${p.tags.map(t => `<span class="tag">${t}</span>`).join('')}
+          </div>
+        </div>
+
+        <div class="quest__nav">
+          ${prev ? `<a class="btn btn--ghost" href="policy.html?id=${prev.id}">‹ นโยบายที่ ${prev.id}</a>` : `<a class="btn btn--ghost" href="policies.html">‹ ทั้งหมด</a>`}
+          <a class="btn btn--ghost" href="policies.html">นโยบายทั้งหมด</a>
+          ${next ? `<a class="btn btn--primary" href="policy.html?id=${next.id}">นโยบายที่ ${next.id} ›</a>` : `<a class="btn btn--primary" href="members.html">พบทีมงาน ›</a>`}
+        </div>
+      `;
+    }
+  </script>
+  <script src="js/anim.js?v=pol6"></script>
+</body>
+</html>
+

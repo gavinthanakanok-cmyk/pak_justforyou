@@ -1,0 +1,18 @@
+# build output (made by tools/build-public.ps1)
+public/
+
+# photos: publish only the ones the website uses
+# (other members' photos and screenshots stay on this computer only)
+photo/*
+!photo/cover.png
+!photo/34649_20260604052445.jpg
+!photo/cut/
+photo/cut/*
+!photo/cut/34649_20260604052445.png
+
+# local tool output / settings
+tools/preview_art.png
+.claude/settings.local.json
+__pycache__/
+Thumbs.db
+desktop.ini

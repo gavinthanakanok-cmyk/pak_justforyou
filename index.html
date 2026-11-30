@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>พรรคก้าวใหม่ — หน้าหลัก</title>
+  <meta name="description" content="พรรคก้าวใหม่ พร้อมสร้างโรงเรียนที่ดีกว่าเดิม เลือกตั้งประธานนักเรียน" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Press+Start+2P&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=pol36" />
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__logo">ก</span>
+        <span>
+          <span class="brand__name">พรรคก้าวใหม่</span><br />
+          <span class="brand__tag">เบอร์ 1 · เลือกตั้งประธานนักเรียน</span>
+        </span>
+      </a>
+      <button class="nav__toggle" aria-label="เปิดเมนู"><span></span><span></span><span></span></button>
+      <ul class="nav__links">
+        <li><a href="index.html" class="active">หน้าหลัก</a></li>
+        <li><a href="members.html">สมาชิก</a></li>
+        <li><a href="policies.html">นโยบาย</a></li>
+        <li><a href="news.html">ข่าวสาร</a></li>
+        <li><a href="policies.html" class="btn btn--primary" style="color:#fff;">เลือกเบอร์ 1</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ===== Hero / Cover ===== -->
+  <section class="hero hero--cover panel">
+    <div class="container hero__inner">
+      <span class="ballot"><b>1</b><span>เบอร์<br>พรรคก้าวใหม่</span></span>
+      <h1 class="poster-h1">โรงเรียนของเรา<br>ควรได้<span class="hl">มากกว่านี้</span></h1>
+      <p class="hero__lead">
+        พวกเรา 11 คนลงสมัครเพราะเบื่อได้ยินคำว่า “เดี๋ยวก่อน” — คราวนี้มาทำให้มันเกิดขึ้นจริง
+      </p>
+      <div class="hero__cta">
+        <a href="policies.html" class="btn btn--primary">อ่านสิ่งที่เราจะทำ</a>
+        <a href="members.html" class="btn btn--ghost">ทีมของเรา</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ข่าวสาร (แถบเลื่อนอัตโนมัติ) ===== -->
+  <section class="section panel section--warm news-sec">
+    <span class="section__wm" aria-hidden="true">ข่าวสาร</span>
+    <div class="container">
+      <div class="section__head section__head--row">
+        <div>
+          <span class="kicker">อัปเดต</span>
+          <h2>ข่าวสารพรรค</h2>
+        </div>
+        <a href="news.html" class="link-more">ดูทั้งหมด →</a>
+      </div>
+      <div class="marquee marquee--news">
+        <div class="marquee__track" id="newsCards"><!-- สร้างจาก js/news-data.js --></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== นโยบายเด่น (การ์ดเนื้อหา) ===== -->
+  <section class="section panel section--warm">
+    <span class="section__wm" aria-hidden="true">นโยบาย</span>
+    <div class="container">
+      <div class="section__head section__head--row">
+        <div>
+          <span class="kicker">นโยบาย</span>
+          <h2>สิ่งที่เราจะลงมือทำ</h2>
+        </div>
+        <a href="policies.html" class="link-more">ดูทั้งหมด →</a>
+      </div>
+      <div class="marquee">
+        <div class="marquee__track" id="policyCards"><!-- สร้างจาก js/policies-data.js --></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ทีมงาน (เลือกตัวละคร สไตล์ Animasters) ===== -->
+  <section class="cs panel" id="cs">
+    <div class="cs__wrap">
+
+      <!-- ซ้าย: ข้อมูลผู้สมัคร -->
+      <div class="cs__left">
+        <span class="cs__ghost" aria-hidden="true">ก้าวใหม่</span>
+
+        <div class="cs__meta" id="csMeta">
+          <span class="cs__eyebrow">✕ ผู้สมัคร · พรรคก้าวใหม่</span>
+          <div class="cs__namewrap">
+            <h2 class="cs__name" id="csName"></h2>
+            <svg class="cs__sign" viewBox="0 0 130 26" fill="none" aria-hidden="true">
+              <path d="M3 17 C 20 4, 36 4, 45 15 S 66 24, 82 12 100 3, 127 11" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="cs__about" id="csAbout"></p>
+        </div>
+
+        <div class="cs__pick">
+          <div class="cs__tabs" id="csTabs">
+            <button class="cs__tab is-active" data-group="lead">คณะบริหาร</button>
+            <button class="cs__tab" data-group="head">หัวหน้าฝ่าย</button>
+            <button class="cs__tab" data-group="member">สมาชิกพรรค</button>
+          </div>
+          <div class="cs__selector">
+            <button class="cs__arrow cs__arrow--prev" id="csPrev" aria-label="ก่อนหน้า">‹</button>
+            <div class="cs__rail" id="csRail"><!-- สร้างจาก js/members-data.js --></div>
+            <button class="cs__arrow cs__arrow--next" id="csNext" aria-label="ถัดไป">›</button>
+          </div>
+          <div class="cs__caption" id="csCaption"></div>
+        </div>
+
+        <div class="cs__group">
+          <h3 class="cs__gname" id="csGname"></h3>
+          <p class="cs__gdesc" id="csGdesc"></p>
+        </div>
+      </div>
+
+      <!-- ขวา: ฉากรูปตัวใหญ่เต็มขอบ -->
+      <div class="cs__art">
+        <span class="cs__hello">พร้อมแล้วใช่ไหม? กา <b>เบอร์ 1</b></span>
+        <span class="cs__sticker" aria-hidden="true"><i>กา เบอร์</i><b>1</b></span>
+        <span class="cs__artwm" id="csWater" aria-hidden="true"></span>
+        <span class="cs__deco" aria-hidden="true"></span>
+        <div class="cs__artimg" id="csFrame"></div>
+        <a class="cs__clip" href="policies.html">
+          <span class="cs__play">▶</span>
+          <span class="cs__cliptx">ดูนโยบาย<br><b>พรรคก้าวใหม่</b></span>
+        </a>
+        <span class="cs__note">*ทีมงานพรรคก้าวใหม่ · เลือกตั้งประธานนักเรียน</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== ปิดท้าย ===== -->
+  <section class="section panel section--warm">
+    <div class="container">
+      <div class="cta">
+        <span class="cta__wm" aria-hidden="true">เบอร์ 1</span>
+        <span class="cta__stamp" aria-hidden="true"><i>กา</i><b>1</b></span>
+        <h2>วันเลือกตั้ง กากบาท<span class="hl">เบอร์ 1</span></h2>
+        <p>อ่านให้จบก่อนตัดสินใจก็ได้ เราไม่กลัวถูกตรวจสอบ เพราะทุกอย่างเราตั้งใจทำจริง</p>
+        <div class="hero__cta" style="justify-content:center;">
+          <a href="policies.html" class="btn btn--ghost">ดูนโยบายทั้งหมด</a>
+          <a href="members.html" class="btn btn--ghost">รู้จักพวกเรา</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer panel panel--footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">
+            <span class="brand__logo">ก</span>
+            <span class="brand__name" style="color:#fff;">พรรคก้าวใหม่</span>
+          </div>
+          <p>เลือกตั้งประธานนักเรียน · โรงเรียนของเรา</p>
+          <p style="margin-top:10px;">ติดตามเรา:
+            <a href="#" style="display:inline;">Instagram</a> ·
+            <a href="#" style="display:inline;">Facebook</a> ·
+            <a href="#" style="display:inline;">TikTok</a>
+          </p>
+        </div>
+        <div>
+          <h4>เมนู</h4>
+          <a href="index.html">หน้าหลัก</a>
+          <a href="members.html">สมาชิก</a>
+          <a href="policies.html">นโยบาย</a>
+        </div>
+        <div class="footer__btns">
+          <h4>ร่วมกับเรา</h4>
+          <a href="policies.html" class="btn btn--primary">ดูนโยบายของเรา</a>
+          <a href="members.html" class="btn btn--ghost" style="color:#fff;border-color:#fff;">รู้จักทีมงาน</a>
+        </div>
+      </div>
+      <div class="footer__bottom">© 2569 พรรคก้าวใหม่ · จัดทำเพื่อการเลือกตั้งประธานนักเรียน โรงเรียนของเรา</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/policies-data.js"></script>
+  <script src="js/news-data.js?v=3"></script>
+  <script src="js/members-data.js?v=4"></script>
+  <script>
+    // การ์ดนโยบายเด่น (แสดง 10 นโยบายแรก เลื่อนอัตโนมัติวนไม่รู้จบ)
+    const polCardHTML = p => `
+      <a class="card" href="policy.html?id=${p.id}">
+        <div class="card__thumb">${p.icon}</div>
+        <div class="card__body">
+          <span class="card__tag">${p.cat}</span>
+          <h3>${p.title}</h3>
+          <p>${p.short}</p>
+          <span class="card__more">อ่านต่อ →</span>
+        </div>
+      </a>`;
+    // ทำซ้ำ 2 ชุดเพื่อให้อนิเมชันวนต่อเนื่องแบบไร้รอยต่อ
+    const polSet = POLICIES.slice(0, 10).map(polCardHTML).join('');
+    document.getElementById('policyCards').innerHTML = polSet + polSet;
+
+    // การ์ดข่าวสาร (เลื่อนอัตโนมัติวนไม่รู้จบ — ทำซ้ำ 2 ชุด)
+    const newsCardHTML = n => `
+      <a class="ncard" href="news.html?id=${n.id}">
+        <div class="ncard__thumb" style="--g:${n.color || 'var(--yellow-deep)'}">
+          <span class="ncard__date">${n.date}</span>
+          ${n.image
+            ? `<img class="ncard__img" src="${n.image}" alt="${n.title}">`
+            : `<span class="ncard__icon">${n.icon}</span>`}
+        </div>
+        <div class="ncard__body">
+          <span class="ncard__cat">${n.cat}</span>
+          <h3>${n.title}</h3>
+          <p>${n.short}</p>
+          <span class="ncard__more">อ่านต่อ →</span>
+        </div>
+      </a>`;
+    const newsSet = NEWS.map(newsCardHTML).join('');
+    document.getElementById('newsCards').innerHTML = newsSet + newsSet;
+
+    // ==== ทีมงานแบบเลือกตัวละคร (Character Select · แบ่งกลุ่ม + แท็บ) ====
+    // รูปใหญ่ (big) ใช้เวอร์ชันลบพื้นหลังใน photo/cut/*.png · รูปเล็กในแถบใช้ต้นฉบับ
+    const cutPath = m => m.photo ? m.photo.replace('photo/', 'photo/cut/').replace(/\.jpg$/i, '.png') : '';
+    const photoTag = (m, big) => {
+      if (!m.photo) return `<span class="ph">${m.initial}</span>`;
+      return big
+        ? `<img src="${cutPath(m)}" alt="${m.name}">`
+        : `<img src="${m.photo}" alt="${m.name}" style="object-position:${m.pos || 'center 15%'}">`;
+    };
+    // เวทีรูปใหญ่: ตัวคน 2 เลเยอร์ (เงาคนซ้อนด้านหลัง + ตัวจริงด้านหน้า)
+    const stageHTML = m => m.photo
+      ? `<span class="cs__fig cs__fig--shadow" style="--m:url('${cutPath(m)}')" aria-hidden="true"></span><img class="cs__fig cs__fig--main" src="${cutPath(m)}" alt="${m.name}">`
+      : `<span class="ph">${m.initial}</span>`;
+
+    const GROUPS = {
+      lead: MEMBERS.filter(m => m.lead),
+      head: MEMBERS.filter(m => !m.lead && !m.member),
+      member: MEMBERS.filter(m => m.member),
+    };
+    const GLABEL = { lead: 'คณะบริหาร', head: 'หัวหน้าฝ่าย', member: 'สมาชิกพรรค' };
+    const GDESC = {
+      lead: 'ทีมนำของพรรคก้าวใหม่ ดูแลภาพรวมและการตัดสินใจหลักของทีมทั้งหมด',
+      head: 'หัวหน้าแต่ละฝ่ายที่ลงมือทำงานจริง ขับเคลื่อนนโยบายลงสู่สนาม',
+      member: 'สมาชิกพรรคก้าวใหม่ที่ร่วมลงแรงขับเคลื่อนนโยบายไปด้วยกัน',
+    };
+
+    const rail    = document.getElementById('csRail');
+    const cs      = document.getElementById('cs');
+    const water   = document.getElementById('csWater');
+    const frame   = document.getElementById('csFrame');
+    const meta    = document.getElementById('csMeta');
+    const csName  = document.getElementById('csName');
+    const csAbout = document.getElementById('csAbout');
+    const csCap   = document.getElementById('csCaption');
+    const csGname = document.getElementById('csGname');
+    const csGdesc = document.getElementById('csGdesc');
+    const tabs    = Array.from(document.querySelectorAll('.cs__tab'));
+
+    const nickOf = m => (m.name.match(/\(([^)]+)\)/) || [, m.name])[1];
+    let gKey = 'lead';
+    let gi = 0;
+
+    function renderRail() {
+      rail.innerHTML = GROUPS[gKey].map((m, i) => `
+        <button class="cs__thumb ${m.tbd ? 'is-tbd' : ''}" data-i="${i}" style="--acc:${m.accent || '#FFC400'}" aria-label="${m.name}">
+          ${photoTag(m)}
+        </button>`).join('');
+      Array.from(rail.children).forEach(t =>
+        t.addEventListener('click', () => select(parseInt(t.dataset.i, 10))));
+    }
+
+    function select(i) {
+      const list = GROUPS[gKey];
+      i = (i + list.length) % list.length;
+      gi = i;
+      const m = list[i];
+
+      // รูป + แถบเลือก: อัปเดตทันที (เฟด)
+      water.textContent = nickOf(m);
+      frame.innerHTML = stageHTML(m);
+      frame.classList.remove('swap'); void frame.offsetWidth; frame.classList.add('swap');
+      Array.from(rail.children).forEach((t, k) => t.classList.toggle('is-active', k === i));
+      const active = rail.children[i];
+      if (active) active.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+
+      // ชื่อ+ข้อมูล: เลื่อนออกไปชิดขอบก่อน แล้วค่อยเปลี่ยนสี/เนื้อหา แล้วเลื่อนกลับเข้า
+      meta.classList.remove('cs__meta--in');
+      void meta.offsetWidth;
+      meta.classList.add('cs__meta--out');
+      clearTimeout(select._t);
+      select._t = setTimeout(() => {
+        cs.style.setProperty('--acc', m.accent || '#FFC400');
+        csName.textContent = m.name;
+        csAbout.innerHTML = m.about ? m.about.replace(/\n/g, '<br>') : m.bio;
+        csCap.textContent = m.role;
+        meta.classList.remove('cs__meta--out');
+        meta.classList.add('cs__meta--in');
+      }, 180);
+    }
+
+    function setGroup(key) {
+      if (gKey === key) return;
+      gKey = key;
+      tabs.forEach(t => t.classList.toggle('is-active', t.dataset.group === key));
+      csGname.textContent = GLABEL[key];
+      csGdesc.textContent = GDESC[key];
+      renderRail();
+      select(0);
+    }
+
+    tabs.forEach(t => t.addEventListener('click', () => setGroup(t.dataset.group)));
+    document.getElementById('csPrev').addEventListener('click', () => select(gi - 1));
+    document.getElementById('csNext').addEventListener('click', () => select(gi + 1));
+    document.addEventListener('keydown', e => {
+      if (e.key === 'ArrowLeft')  select(gi - 1);
+      else if (e.key === 'ArrowRight') select(gi + 1);
+    });
+
+    csGname.textContent = GLABEL[gKey];
+    csGdesc.textContent = GDESC[gKey];
+    renderRail();
+    select(0);
+  </script>
+  <script src="js/anim.js?v=pol6"></script>
+  <script src="js/fullpage.js?v=pol8"></script>
+</body>
+</html>
+

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>พรรคก้าวใหม่ — นโยบาย</title>
+  <meta name="description" content="นโยบายพรรคก้าวใหม่ สำหรับการเลือกตั้งประธานนักเรียน" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Press+Start+2P&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=pol34" />
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__logo">ก</span>
+        <span>
+          <span class="brand__name">พรรคก้าวใหม่</span><br />
+          <span class="brand__tag">เบอร์ 1 · เลือกตั้งประธานนักเรียน</span>
+        </span>
+      </a>
+      <button class="nav__toggle" aria-label="เปิดเมนู"><span></span><span></span><span></span></button>
+      <ul class="nav__links">
+        <li><a href="index.html">หน้าหลัก</a></li>
+        <li><a href="members.html">สมาชิก</a></li>
+        <li><a href="policies.html" class="active">นโยบาย</a></li>
+        <li><a href="news.html">ข่าวสาร</a></li>
+        <li><a href="policies.html" class="btn btn--primary" style="color:#fff;">เลือกเบอร์ 1</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ===== Page header ===== -->
+  <section class="pagehead">
+    <span class="section__wm" aria-hidden="true">นโยบาย</span>
+    <div class="container">
+      <div class="crumbs">หน้าหลัก / นโยบาย</div>
+      <h1>นโยบายของเรา</h1>
+      <p>ทุกนโยบายมาจากปัญหาจริงของนักเรียน พร้อมแผนงานที่ทำได้จริง</p>
+    </div>
+  </section>
+
+  <!-- ===== รายการนโยบาย (ทั้งหมดในหน้าเดียว) ===== -->
+  <section class="section section--warm">
+    <div class="container">
+      <p style="text-align:center;color:var(--ink-soft);margin:-24px auto 40px;max-width:56ch;">
+        เรามีทั้งหมด <b style="color:var(--gold)" id="polTotal">20</b> นโยบาย —
+        แตะที่นโยบายเพื่อดูเป้าหมาย แผนงาน และกรอบเวลาแบบละเอียด
+      </p>
+
+      <div class="pol-grid" id="policyGrid"><!-- สร้างจาก js/policies-data.js --></div>
+
+      <!-- CTA -->
+      <div class="container" style="margin-top:56px;">
+        <div class="cta">
+          <span class="cta__wm" aria-hidden="true">เบอร์ 1</span>
+          <span class="cta__stamp" aria-hidden="true"><i>กา</i><b>1</b></span>
+          <h2>เห็นด้วยกับนโยบายของเราไหม?</h2>
+          <p>ถ้าใช่ วันเลือกตั้งนี้ ขอเสียงของคุณให้เบอร์ 1 พรรคก้าวใหม่ แล้วมาทำให้เกิดขึ้นจริงไปด้วยกัน</p>
+          <div class="hero__cta" style="justify-content:center;">
+            <a href="members.html" class="btn btn--ghost">รู้จักทีมงาน</a>
+            <a href="index.html" class="btn btn--ghost">กลับหน้าหลัก</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">
+            <span class="brand__logo">ก</span>
+            <span class="brand__name" style="color:#fff;">พรรคก้าวใหม่</span>
+          </div>
+          <p>เลือกตั้งประธานนักเรียน · โรงเรียนของเรา</p>
+          <p style="margin-top:10px;">ติดตามเรา:
+            <a href="#" style="display:inline;">Instagram</a> ·
+            <a href="#" style="display:inline;">Facebook</a> ·
+            <a href="#" style="display:inline;">TikTok</a>
+          </p>
+        </div>
+        <div>
+          <h4>เมนู</h4>
+          <a href="index.html">หน้าหลัก</a>
+          <a href="members.html">สมาชิก</a>
+          <a href="policies.html">นโยบาย</a>
+        </div>
+        <div class="footer__btns">
+          <h4>ร่วมกับเรา</h4>
+          <a href="policies.html" class="btn btn--primary">ดูนโยบายของเรา</a>
+          <a href="members.html" class="btn btn--ghost" style="color:#fff;border-color:#fff;">รู้จักทีมงาน</a>
+        </div>
+      </div>
+      <div class="footer__bottom">© 2569 พรรคก้าวใหม่ · จัดทำเพื่อการเลือกตั้งประธานนักเรียน โรงเรียนของเรา</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/policies-data.js"></script>
+  <script>
+    // ---- แสดงนโยบายทั้งหมดต่อกันในหน้าเดียว (เลื่อนลงไปเรื่อย ๆ) ----
+    const grid = document.getElementById('policyGrid');
+    document.getElementById('polTotal').textContent = POLICIES.length;
+
+    const cardHTML = p => `
+      <a class="pcard" href="policy.html?id=${p.id}">
+        <div class="pcard__top">
+          <span class="pcard__icon">${p.icon}</span>
+          <span class="pcard__cat">${p.cat}</span>
+        </div>
+        <div class="pcard__body">
+          <span class="pcard__num">นโยบายที่ ${p.id}</span>
+          <h3>${p.title}</h3>
+          <p>${p.short}</p>
+          <div class="policy__tags">
+            ${p.tags.map(t => `<span class="tag">${t}</span>`).join('')}
+          </div>
+          <span class="pcard__more">ดูรายละเอียด →</span>
+        </div>
+      </a>`;
+
+    grid.innerHTML = POLICIES.map(cardHTML).join('');
+    grid.classList.add('is-in');
+  </script>
+  <script src="js/anim.js?v=pol6"></script>
+</body>
+</html>
+
