@@ -18,6 +18,24 @@ python -m http.server 8000
 # แล้วเปิด http://localhost:8000
 ```
 
+## เว็บจริง (GitHub Pages)
+- เว็บ: https://gavinthanakanok-cmyk.github.io/kaomai-party/
+- โค้ด: https://github.com/gavinthanakanok-cmyk/kaomai-party
+
+### วิธีอัปเดตเว็บ
+แก้ไฟล์ตามปกติ แล้วรันในโฟลเดอร์นี้:
+
+```powershell
+git add -A
+git commit -m "อธิบายสั้น ๆ ว่าแก้อะไร"
+git push
+```
+
+รอประมาณ 1 นาที เว็บจริงจะอัปเดตเอง (ถ้ายังเห็นของเก่า ให้กด Ctrl+F5)
+
+> รูปใน `photo/` จะ **ไม่ถูกอัปโหลด** ยกเว้นที่ระบุไว้ใน `.gitignore` (ตอนนี้มีแค่รูปประธาน + cover)
+> ถ้าจะใช้รูปใหม่บนเว็บ ต้องเพิ่มบรรทัด `!photo/ชื่อไฟล์` ใน `.gitignore` ด้วย
+
 ## ธีมสี (แก้ได้ที่ `css/style.css` → `:root`)
 - 🟠 ส้ม `#F26522` — สีหลัก
 - 🔵 น้ำเงินกรมท่า `#16324F` — สีคู่ (น่าเชื่อถือ)
