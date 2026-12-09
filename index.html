@@ -7,10 +7,49 @@
   <meta name="description" content="พรรค Just for u พร้อมสร้างโรงเรียนที่ดีกว่าเดิม เลือกตั้งประธานนักเรียน" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Press+Start+2P&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=pol37" />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Kanit:wght@400;500;600;700;800&family=Press+Start+2P&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=jfu1" />
+  <script>
+    /* intro: เล่นเมื่อเปิดเว็บเข้ามาใหม่หรือรีเฟรช · ไม่เล่นเมื่อกดกลับมาหน้าแรกจากหน้าอื่นในเว็บ · บังคับเล่น: ?intro */
+    (function () {
+      try {
+        var d = document.documentElement, force = /[?&]intro\b/.test(location.search);
+        if (!force && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        var nav = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
+        var type = nav ? nav.type : "navigate";
+        var internal = document.referrer && document.referrer.indexOf(location.origin + "/") === 0;
+        if (force || type === "reload" || !internal) d.classList.add("intro-on");
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
+
+  <!-- ===== Intro: หัวใจ (mask) → ชื่อพรรค (kinetic typography) → เปิดหน้าเว็บ ===== -->
+  <div class="intro" id="intro">
+    <div class="intro__fill"></div>
+    <svg class="intro__veil" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <radialGradient id="introRed" cx="50%" cy="40%" r="75%">
+          <stop offset="0" stop-color="#D7193A"/><stop offset=".45" stop-color="#C8102E"/><stop offset="1" stop-color="#7E0A1D"/>
+        </radialGradient>
+        <mask id="introHoleMask" maskUnits="userSpaceOnUse" x="-200" y="-200" width="500" height="500">
+          <rect x="-200" y="-200" width="500" height="500" fill="#fff"/>
+          <g transform="translate(45 45.5) scale(.1)"><path class="intro__hole" fill="#000" d="M50 88C20 66 0 48 0 26 0 11 11 0 26 0c11 0 19 6 24 15C55 6 63 0 74 0c15 0 26 11 26 26 0 22-20 40-50 62z"/></g>
+        </mask>
+      </defs>
+      <rect x="-200" y="-200" width="500" height="500" fill="url(#introRed)" mask="url(#introHoleMask)"/>
+    </svg>
+    <span class="intro__ring" aria-hidden="true"></span>
+    <span class="intro__ring intro__ring--2" aria-hidden="true"></span>
+    <div class="intro__type" role="img" aria-label="พรรค Just for u · คิดเพื่อคุณ ทำเพื่อคุณ">
+      <span class="intro__party" aria-hidden="true">พรรค · เบอร์ 1</span>
+      <span class="intro__just" aria-hidden="true"><span style="--i:0">J</span><span style="--i:1">u</span><span style="--i:2">s</span><span style="--i:3">t</span></span>
+      <span class="intro__foru" aria-hidden="true"><span style="--i:0">F</span><span style="--i:1">O</span><span style="--i:2">R</span><span class="intro__u">U</span></span>
+      <span class="intro__tag" aria-hidden="true"><span><b>คิดเพื่อคุณ</b></span><span><b>ทำเพื่อคุณ</b></span></span>
+    </div>
+    <button class="intro__skip" type="button">ข้าม ›</button>
+  </div>
 
   <!-- ===== Navbar ===== -->
   <header class="nav">
@@ -191,7 +230,7 @@
   <script src="js/main.js"></script>
   <script src="js/policies-data.js?v=2"></script>
   <script src="js/news-data.js?v=4"></script>
-  <script src="js/members-data.js?v=4"></script>
+  <script src="js/members-data.js?v=5"></script>
   <script>
     // การ์ดนโยบายเด่น (แสดง 10 นโยบายแรก เลื่อนอัตโนมัติวนไม่รู้จบ)
     const polCardHTML = p => `
@@ -211,7 +250,7 @@
     // การ์ดข่าวสาร (เลื่อนอัตโนมัติวนไม่รู้จบ — ทำซ้ำ 2 ชุด)
     const newsCardHTML = n => `
       <a class="ncard" href="news.html?id=${n.id}">
-        <div class="ncard__thumb" style="--g:${n.color || 'var(--yellow-deep)'}">
+        <div class="ncard__thumb" style="--g:${n.color || 'var(--primary-deep)'}">
           <span class="ncard__date">${n.date}</span>
           ${n.image
             ? `<img class="ncard__img" src="${n.image}" alt="${n.title}">`
@@ -271,7 +310,7 @@
 
     function renderRail() {
       rail.innerHTML = GROUPS[gKey].map((m, i) => `
-        <button class="cs__thumb ${m.tbd ? 'is-tbd' : ''}" data-i="${i}" style="--acc:${m.accent || '#FFC400'}" aria-label="${m.name}">
+        <button class="cs__thumb ${m.tbd ? 'is-tbd' : ''}" data-i="${i}" style="--acc:${m.accent || '#C8102E'}" aria-label="${m.name}">
           ${photoTag(m)}
         </button>`).join('');
       Array.from(rail.children).forEach(t =>
@@ -298,7 +337,7 @@
       meta.classList.add('cs__meta--out');
       clearTimeout(select._t);
       select._t = setTimeout(() => {
-        cs.style.setProperty('--acc', m.accent || '#FFC400');
+        cs.style.setProperty('--acc', m.accent || '#C8102E');
         csName.textContent = m.name;
         csAbout.innerHTML = m.about ? m.about.replace(/\n/g, '<br>') : m.bio;
         csCap.textContent = m.role;
@@ -331,7 +370,9 @@
     select(0);
   </script>
   <script src="js/anim.js?v=pol6"></script>
-  <script src="js/fullpage.js?v=pol9"></script>
+  <script src="js/fullpage.js?v=jfu1"></script>
+  <script src="js/scrollfx.js?v=1"></script>
+  <script src="js/intro.js?v=1"></script>
 </body>
 </html>
 

@@ -7,7 +7,7 @@
    ========================================================================== */
 const MEMBERS = [
   {
-    id: 1, lead: true, initial: "พ", photo: "photo/34649_20260604052445.jpg", pos: "center 26%", accent: "#16A34A",
+    id: 1, lead: true, initial: "พ", photo: "photo/34649_20260604052445.jpg", pos: "center 26%", accent: "#C8102E",
     name: "กวินท์ ธนกนก (พัตเตอร์)",
     role: "ประธานนักเรียน · เบอร์ 1",
     class: "ประธาน",

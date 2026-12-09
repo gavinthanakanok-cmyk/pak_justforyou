@@ -7,8 +7,8 @@
   <meta name="description" content="พบกับทีมงานพรรค Just for u ผู้สมัครประธานนักเรียนและทีมงานทุกคน" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Press+Start+2P&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=pol34" />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Kanit:wght@400;500;600;700;800&family=Press+Start+2P&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=jfu1" />
 </head>
 <body>
 
@@ -127,7 +127,7 @@
   </div>
 
   <script src="js/main.js"></script>
-  <script src="js/members-data.js?v=4"></script>
+  <script src="js/members-data.js?v=5"></script>
   <script>
     // ---- รูป: ใช้รูปจริงถ้ามี photo, ไม่งั้นใช้ตัวอักษร initial ----
     //   pos = จุดโฟกัสของรูป (รับค่าแยกได้ระหว่างการ์ด กับ pop-up)
@@ -138,7 +138,7 @@
     // ---- สร้างการ์ดสมาชิก (คลิกที่รูปเพื่อเปิด pop-up) ----
     // แต่ละคนมีสี accent ของตัวเอง (จับคู่กับรูป) แต่สีหลักของเว็บยังเป็นส้ม
     const cardHTML = m => `
-      <article class="person ${m.lead ? 'person--lead' : ''} ${m.tbd ? 'person--tbd' : ''}" style="--acc:${m.accent || 'var(--gold)'}">
+      <article class="person ${m.lead ? 'person--lead' : ''} ${m.tbd ? 'person--tbd' : ''}" style="--acc:${m.accent || 'var(--accent)'}">
         <button class="person__photo person__photo--btn" data-open="${m.id}" aria-label="ดูประวัติ ${m.name}">
           ${m.id === 1 ? `<span class="person__no">เบอร์ 1</span>` : ''}
           ${photoHTML(m)}
@@ -164,7 +164,7 @@
       const m = MEMBERS.find(x => x.id === id);
       if (!m) return;
       modalBody.innerHTML = `
-        <div class="pf" style="--acc:${m.accent || 'var(--gold)'}">
+        <div class="pf" style="--acc:${m.accent || 'var(--accent)'}">
           <div class="pf__photo ${m.lead ? 'pf__photo--lead' : ''}">${photoHTML(m, m.posModal || 'center 15%')}</div>
           <div class="pf__class">${m.class}</div>
           <h3 class="pf__name">${m.name}</h3>

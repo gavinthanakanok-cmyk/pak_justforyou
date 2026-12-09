@@ -16,3 +16,6 @@ tools/preview_art.png
 __pycache__/
 Thumbs.db
 desktop.ini
+
+# reference images that are not part of the site
+photo drop/

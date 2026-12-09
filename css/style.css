@@ -1,16 +1,20 @@
 /* ==========================================================================
-   พรรคก้าวใหม่ — YELLOW EDITION
-   เหลืองสดเป็นพื้น (ตัวอักษรเข้ม) + ทองเข้มเป็นตัวเน้นบนพื้นขาว (อ่านง่าย)
+   พรรค Just for u — RED HEART EDITION (ธีมจากโลโก้: แดง · ครีม · เงิน)
+   แดงเป็นพื้น/ปุ่ม (ตัวอักษรขาว) + แดงเข้มเป็นตัวเน้นบนพื้นขาว
    ========================================================================== */
 
 :root {
-  --yellow:        #FFC400;   /* เหลืองสด ใช้เป็นพื้น/ปุ่ม */
-  --yellow-deep:   #E8A800;   /* เหลืองเข้ม ตอน hover */
-  --gold:          #8A6500;   /* ทองเข้ม สำหรับตัวอักษรเน้นบนพื้นขาว */
-  --yellow-soft:   #FFF3C4;   /* เหลืองอ่อน ไว้ทำพื้น/แท็ก */
-  --yellow-tint:   #FFFBEA;
+  --primary:       #C8102E;   /* แดงหัวใจ (จากโลโก้) ใช้เป็นพื้น/ปุ่ม */
+  --primary-deep:  #9E0B22;   /* แดงเข้ม ตอน hover */
+  --accent:        #A50E26;   /* แดงเข้ม สำหรับตัวอักษรเน้นบนพื้นขาว */
+  --primary-soft:  #FBE3E6;   /* ชมพูอ่อน ไว้ทำพื้น/แท็ก */
+  --primary-tint:  #FFF7F3;   /* ครีมอมชมพู */
+  --on-primary:    #FFFFFF;   /* ตัวอักษรบนพื้นแดง */
+  --cream:         #F7EEE3;   /* ครีม (พื้นโลโก้) */
+  --silver:        #C3C8CE;   /* เงินโครเมียม (โซ่ในโลโก้) */
+  --silver-deep:   #7D848D;
 
-  --ink:           #1A1A1A;   /* ข้อความหลัก + ข้อความบนพื้นเหลือง */
+  --ink:           #1A1A1A;   /* ข้อความหลัก */
   --ink-soft:      #5C5C5C;
   --line:          #E6E6E6;
   --bg:            #FFFFFF;
@@ -58,10 +62,10 @@ img { max-width: 100%; display: block; }
   transition: transform .14s ease, background .14s ease, color .14s ease, box-shadow .14s ease;
 }
 .btn:hover { transform: translateY(-2px); }
-.btn--primary { background: var(--yellow); color: var(--ink); box-shadow: var(--shadow-sm); }
-.btn--primary:hover { background: var(--yellow-deep); }
-.btn--ghost { background: transparent; color: var(--gold); border-color: var(--gold); }
-.btn--ghost:hover { background: var(--yellow); color: var(--ink); border-color: var(--yellow); }
+.btn--primary { background: var(--primary); color: var(--on-primary); box-shadow: var(--shadow-sm); }
+.btn--primary:hover { background: var(--primary-deep); }
+.btn--ghost { background: transparent; color: var(--accent); border-color: var(--accent); }
+.btn--ghost:hover { background: var(--primary); color: var(--on-primary); border-color: var(--primary); }
 
 /* ---------- Navbar ---------- */
 .nav {
@@ -74,12 +78,12 @@ img { max-width: 100%; display: block; }
 .brand { display: flex; align-items: center; gap: .7rem; }
 .brand__logo {
   width: 44px; height: 44px; border-radius: 10px;
-  background: var(--yellow); color: var(--ink);
+  background: var(--primary); color: var(--on-primary);
   display: grid; place-items: center;
-  font-family: 'Kanit'; font-weight: 700; font-size: 1.4rem;
+  font-family: 'Dancing Script', 'Kanit', cursive; font-weight: 700; font-size: 1.75rem;
 }
 .brand__name { font-size: 1.25rem; font-weight: 700; }
-.brand__tag { font-size: .72rem; color: var(--gold); font-weight: 600; }
+.brand__tag { font-size: .72rem; color: var(--accent); font-weight: 600; }
 
 .nav__links { display: flex; align-items: center; gap: .3rem; list-style: none; }
 .nav__links a {
@@ -87,10 +91,10 @@ img { max-width: 100%; display: block; }
   font-family: 'Kanit', sans-serif; font-weight: 500; color: var(--ink);
   transition: color .15s, background .15s;
 }
-.nav__links a:hover { color: var(--gold); }
-.nav__links a.active { color: var(--gold); }
-.nav__links a.btn--primary { color: var(--ink); }
-.nav__links a.btn--primary:hover { color: var(--ink); }
+.nav__links a:hover { color: var(--accent); }
+.nav__links a.active { color: var(--accent); }
+.nav__links a.btn--primary { color: var(--on-primary); }
+.nav__links a.btn--primary:hover { color: var(--on-primary); }
 
 .nav__toggle { display: none; background: none; border: none; cursor: pointer;
   width: 44px; height: 44px; flex-direction: column; justify-content: center; gap: 5px; }
@@ -108,24 +112,24 @@ img { max-width: 100%; display: block; }
 }
 .hero--cover::after {
   content: ''; position: absolute; inset: 0; z-index: 0;
-  background: linear-gradient(90deg, rgba(23,23,23,.78) 0%, rgba(23,23,23,.42) 55%, rgba(255,196,0,.42) 100%);
+  background: linear-gradient(90deg, rgba(23,23,23,.78) 0%, rgba(23,23,23,.42) 55%, rgba(200,16,46,.5) 100%);
 }
 @keyframes heroKen { to { transform: scale(1.18); } }
 .hero__inner { max-width: 660px; position: relative; z-index: 1; }
 .hero--cover h1, .hero--cover .hero__lead { color: #fff; }
 .hero__eyebrow {
   display: inline-block; margin-bottom: 1.1rem;
-  background: var(--yellow); color: var(--ink);
+  background: var(--primary); color: var(--on-primary);
   font-family: 'Kanit'; font-weight: 600; font-size: .82rem; letter-spacing: .5px;
   padding: .42rem 1rem; border-radius: 999px;
 }
 .hero h1 { font-size: clamp(2.3rem, 5.5vw, 3.6rem); font-weight: 700; }
-.hero h1 .accent { color: var(--gold); }
-.hero--cover h1 .accent { color: #FFE08A; }
+.hero h1 .accent { color: var(--accent); }
+.hero--cover h1 .accent { color: #FFD3DA; }
 .hero__lead { font-size: 1.15rem; color: var(--ink-soft); margin: 1.1rem 0 2rem; max-width: 48ch; }
 /* ความหมายชื่อพรรค (ใต้หัวข้อหน้าแรก) */
 .hero__meaning {
-  margin: 1rem 0 0; font-family: 'Kanit'; font-size: 1.05rem; color: #FFE08A;
+  margin: 1rem 0 0; font-family: 'Kanit'; font-size: 1.05rem; color: #FFD3DA;
   animation: fadeUp .7s .22s both;
 }
 .hero__meaning b { color: #fff; font-weight: 600; }
@@ -137,11 +141,11 @@ img { max-width: 100%; display: block; }
 .section--tint { background: var(--mist); }
 .section__head { max-width: 780px; margin: 0 0 52px; text-align: left; }
 .section__head .kicker {
-  color: var(--gold); font-family: 'Kanit'; font-weight: 700;
+  color: var(--accent); font-family: 'Kanit'; font-weight: 700;
   letter-spacing: 1.5px; text-transform: uppercase; font-size: .82rem;
   display: inline-flex; align-items: center; gap: .55rem;
 }
-.section__head .kicker::before { content: ''; width: 26px; height: 3px; background: var(--yellow); display: inline-block; }
+.section__head .kicker::before { content: ''; width: 26px; height: 3px; background: var(--primary); display: inline-block; }
 .section__head h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); font-weight: 700; margin: .5rem 0 .6rem; }
 .section__head p { color: var(--ink-soft); }
 
@@ -158,11 +162,11 @@ img { max-width: 100%; display: block; }
 .feature p { color: var(--ink-soft); }
 .num {
   font-family: 'Kanit'; font-weight: 700; font-size: 2.2rem;
-  color: var(--gold); line-height: 1; display: block; margin-bottom: .6rem;
+  color: var(--accent); line-height: 1; display: block; margin-bottom: .6rem;
 }
 
 /* ---------- แถบสถิติ (แถบเหลือง) ---------- */
-.stats { background: var(--yellow); }
+.stats { background: var(--primary); }
 .stats .container { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; text-align: center; }
 .stat__num { font-family: 'Kanit'; font-weight: 700; font-size: 2.8rem; color: var(--ink); line-height: 1; }
 .stat__label { color: #6b5600; font-size: .98rem; margin-top: .5rem; }
@@ -171,7 +175,7 @@ img { max-width: 100%; display: block; }
 .people { display: grid; grid-template-columns: repeat(auto-fill, minmax(228px, 1fr)); gap: 26px; }
 .person {
   background: var(--white); border: 1px solid var(--line);
-  border-radius: var(--radius); overflow: hidden; --acc: var(--gold);
+  border-radius: var(--radius); overflow: hidden; --acc: var(--accent);
   display: flex; flex-direction: column;
   transition: transform .18s ease, box-shadow .18s ease, border-color .18s;
 }
@@ -180,7 +184,7 @@ img { max-width: 100%; display: block; }
   position: relative; width: 100%; aspect-ratio: 3 / 4;
   background: var(--mist); overflow: hidden;
   display: grid; place-items: center;
-  font-family: 'Kanit'; font-weight: 700; font-size: 3rem; color: var(--gold);
+  font-family: 'Kanit'; font-weight: 700; font-size: 3rem; color: var(--accent);
 }
 .person__photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s ease; }
 .person__photo--btn { appearance: none; border: 0; padding: 0; cursor: pointer; }
@@ -188,9 +192,9 @@ img { max-width: 100%; display: block; }
 .person__no {
   position: absolute; top: 12px; left: 12px; z-index: 2;
   padding: .28rem .7rem; border-radius: 7px;
-  background: var(--yellow); color: var(--ink);
+  background: var(--primary); color: var(--on-primary);
   font-family: 'Kanit'; font-weight: 700; font-size: .82rem;
-  transform: rotate(-4deg); box-shadow: 0 4px 12px rgba(255,196,0,.5);
+  transform: rotate(-4deg); box-shadow: 0 4px 12px rgba(200,16,46,.35);
 }
 .person__ready {
   position: absolute; bottom: 10px; right: 10px; z-index: 2;
@@ -203,14 +207,14 @@ img { max-width: 100%; display: block; }
 .person__name { font-family: 'Kanit'; font-weight: 600; font-size: 1.12rem; }
 .person__role {
   align-self: flex-start; margin: .45rem 0 .7rem;
-  background: var(--yellow-soft); color: var(--gold);
+  background: var(--primary-soft); color: var(--accent);
   font-family: 'Kanit'; font-weight: 600; font-size: .78rem;
   padding: .2rem .7rem; border-radius: 999px;
 }
 .person__bio { color: var(--ink-soft); font-size: .92rem; }
 .person__meta { margin-top: auto; padding-top: 12px; font-size: .82rem; color: var(--ink-soft); }
 .person__meta b { color: var(--ink); font-weight: 600; }
-.person--lead { border-top: 4px solid var(--yellow); }
+.person--lead { border-top: 4px solid var(--primary); }
 .person--tbd { border-style: dashed; opacity: .75; }
 .person--tbd .person__photo { color: var(--ink-soft); }
 .person--tbd .person__name { color: var(--ink-soft); }
@@ -231,10 +235,10 @@ img { max-width: 100%; display: block; }
   background: var(--mist); color: var(--ink); border: 1px solid var(--line);
   font-size: 1rem; transition: .15s;
 }
-.modal__close:hover { background: var(--yellow); color: var(--ink); border-color: var(--yellow); }
+.modal__close:hover { background: var(--primary); color: var(--on-primary); border-color: var(--primary); }
 
 /* การ์ดพอร์ตโฟลิโอ (รูปตรงกลาง) */
-.pf { text-align: center; --acc: var(--gold); }
+.pf { text-align: center; --acc: var(--accent); }
 .pf__photo {
   width: 150px; height: 150px; margin: 0 auto 18px; border-radius: 16px;
   background: var(--mist); overflow: hidden; display: grid; place-items: center;
@@ -244,11 +248,11 @@ img { max-width: 100%; display: block; }
 .pf__photo img { width: 100%; height: 100%; object-fit: cover; }
 .pf__class { font-family: 'Kanit'; font-weight: 700; font-size: .82rem; letter-spacing: 1px; color: var(--acc); }
 .pf__name { font-size: 1.5rem; margin: .35rem 0 .2rem; }
-.pf__role { color: var(--gold); font-family: 'Kanit'; font-weight: 600; }
+.pf__role { color: var(--accent); font-family: 'Kanit'; font-weight: 600; }
 .pf__quote { color: var(--ink); font-style: italic; margin: 14px auto 22px; max-width: 40ch;
   border-left: 3px solid var(--acc); display: inline-block; padding-left: 12px; text-align: left; }
 .pf__body { text-align: left; max-width: 540px; margin-inline: auto; }
-.pf__body h4 { font-family: 'Kanit'; font-weight: 700; font-size: .95rem; color: var(--gold); margin-bottom: 10px; }
+.pf__body h4 { font-family: 'Kanit'; font-weight: 700; font-size: .95rem; color: var(--accent); margin-bottom: 10px; }
 .pf__bio { color: var(--ink); font-size: 1rem; white-space: pre-line; }
 .pf__placeholder { color: var(--ink-soft); font-style: italic; }
 .pf .tag { color: var(--acc); border-color: var(--acc); }
@@ -263,12 +267,12 @@ img { max-width: 100%; display: block; }
   background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 24px 26px; transition: transform .16s, box-shadow .16s, border-color .16s;
 }
-.policy:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: var(--yellow); }
+.policy:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: var(--primary); }
 .policy__no { width: 76px; text-align: center; }
-.policy__lv { display: block; font-family: 'Kanit'; font-weight: 600; font-size: .72rem; color: var(--gold); margin-bottom: .35rem; }
+.policy__lv { display: block; font-family: 'Kanit'; font-weight: 600; font-size: .72rem; color: var(--accent); margin-bottom: .35rem; }
 .policy__badge {
   width: 58px; height: 58px; margin-inline: auto; border-radius: 14px;
-  background: var(--yellow-soft); color: var(--gold);
+  background: var(--primary-soft); color: var(--accent);
   font-family: 'Kanit'; font-weight: 700; font-size: 1.5rem;
   display: grid; place-items: center;
 }
@@ -297,34 +301,34 @@ img { max-width: 100%; display: block; }
   min-height: 320px;
   transition: transform .18s ease, box-shadow .18s ease, border-color .18s;
 }
-.pcard:hover { transform: translateY(-5px); box-shadow: var(--shadow); border-color: var(--yellow); }
+.pcard:hover { transform: translateY(-5px); box-shadow: var(--shadow); border-color: var(--primary); }
 .pcard__top {
   display: flex; align-items: center; gap: 14px; padding: 22px 26px;
-  background: linear-gradient(135deg, var(--yellow), var(--yellow-deep));
-  color: var(--ink);
+  background: linear-gradient(135deg, var(--primary), var(--primary-deep));
+  color: var(--on-primary);
 }
 .pcard__icon { font-size: 2.6rem; line-height: 1; }
 .pcard__cat { font-family: 'Kanit'; font-weight: 700; font-size: .95rem; letter-spacing: .3px; }
 .pcard__body { padding: 22px 26px 26px; display: flex; flex-direction: column; flex: 1; }
 .pcard__num {
   align-self: flex-start; font-family: 'Kanit'; font-weight: 700; font-size: .74rem;
-  color: var(--gold); background: var(--yellow-soft);
+  color: var(--accent); background: var(--primary-soft);
   padding: .18rem .7rem; border-radius: 999px; margin-bottom: .7rem;
 }
 .pcard h3 { font-size: 1.32rem; margin-bottom: .5rem; line-height: 1.3; }
 .pcard p { color: var(--ink-soft); font-size: 1rem; flex: 1; }
 .pcard .policy__tags { margin: .9rem 0 0; }
-.pcard__more { margin-top: 1.1rem; font-family: 'Kanit'; font-weight: 700; color: var(--gold); }
+.pcard__more { margin-top: 1.1rem; font-family: 'Kanit'; font-weight: 700; color: var(--accent); }
 
 /* แถบเลื่อนหน้า */
 .pager { display: flex; align-items: center; justify-content: center; gap: 20px; flex-wrap: wrap; }
 .pager__btn {
   font-family: 'Kanit'; font-weight: 600; font-size: 1rem; cursor: pointer;
   padding: .7rem 1.4rem; border-radius: 999px;
-  background: var(--yellow); color: var(--ink); border: 2px solid var(--yellow);
+  background: var(--primary); color: var(--on-primary); border: 2px solid var(--primary);
   transition: transform .14s ease, background .14s ease, opacity .14s ease;
 }
-.pager__btn:hover:not(:disabled) { background: var(--yellow-deep); border-color: var(--yellow-deep); transform: translateY(-2px); }
+.pager__btn:hover:not(:disabled) { background: var(--primary-deep); border-color: var(--primary-deep); transform: translateY(-2px); }
 .pager__btn:disabled { opacity: .38; cursor: not-allowed; background: var(--mist); color: var(--ink-soft); border-color: var(--line); }
 .pager__dots { display: flex; align-items: center; gap: 10px; }
 .dot {
@@ -332,23 +336,23 @@ img { max-width: 100%; display: block; }
   background: var(--line); border: none; padding: 0;
   transition: background .16s ease, transform .16s ease;
 }
-.dot:hover { background: var(--yellow-deep); }
-.dot.is-active { background: var(--yellow); transform: scale(1.35); box-shadow: 0 0 0 3px var(--yellow-soft); }
+.dot:hover { background: var(--primary-deep); }
+.dot.is-active { background: var(--primary); transform: scale(1.35); box-shadow: 0 0 0 3px var(--primary-soft); }
 
 /* ---------- รายละเอียดนโยบาย ---------- */
 .quest { max-width: 840px; margin-inline: auto; }
 .quest__top { display: flex; align-items: center; gap: 20px; margin-bottom: 24px; }
 .quest__badge {
   width: 84px; height: 84px; flex: none; border-radius: 18px;
-  background: var(--yellow-soft); color: var(--gold);
+  background: var(--primary-soft); color: var(--accent);
   font-family: 'Kanit'; font-weight: 700; font-size: 1.7rem;
   display: grid; place-items: center;
 }
-.quest__lv { font-family: 'Kanit'; font-weight: 600; font-size: .8rem; color: var(--gold); }
+.quest__lv { font-family: 'Kanit'; font-weight: 600; font-size: .8rem; color: var(--accent); }
 .quest__title { font-size: clamp(1.5rem, 4vw, 2.2rem); margin-top: .4rem; }
 .quest__intro {
   color: var(--ink); font-size: 1.08rem;
-  background: var(--yellow-tint); border-left: 4px solid var(--yellow);
+  background: var(--primary-tint); border-left: 4px solid var(--primary);
   padding: 18px 22px; border-radius: var(--radius-sm); margin-bottom: 30px;
 }
 .quest__panel {
@@ -358,13 +362,13 @@ img { max-width: 100%; display: block; }
 .quest__panel h3 { font-family: 'Kanit'; font-weight: 700; font-size: 1.05rem; color: var(--ink); margin-bottom: 16px; }
 .quest__list { list-style: none; display: grid; gap: 12px; }
 .quest__list li { display: grid; grid-template-columns: 24px 1fr; gap: 12px; align-items: start; color: var(--ink); }
-.quest__list li::before { content: '✓'; color: var(--gold); font-weight: 700; }
+.quest__list li::before { content: '✓'; color: var(--accent); font-weight: 700; }
 .quest__list--steps li::before { content: none; }
 .quest__list--steps li b {
   display: grid; place-items: center; width: 24px; height: 24px; border-radius: 7px;
-  background: var(--yellow); color: var(--ink); font-family: 'Kanit'; font-weight: 700; font-size: .85rem;
+  background: var(--primary); color: var(--on-primary); font-family: 'Kanit'; font-weight: 700; font-size: .85rem;
 }
-.quest__reward { display: inline-flex; align-items: center; gap: .5rem; color: var(--gold); font-family: 'Kanit'; font-weight: 600; }
+.quest__reward { display: inline-flex; align-items: center; gap: .5rem; color: var(--accent); font-family: 'Kanit'; font-weight: 600; }
 .quest__nav { display: flex; justify-content: space-between; gap: 14px; margin-top: 30px; flex-wrap: wrap; }
 
 /* ---------- CTA ---------- */
@@ -375,7 +379,7 @@ img { max-width: 100%; display: block; }
   position: relative; overflow: hidden;
   background:
     radial-gradient(70% 55% at 8% 0%, rgba(255,255,255,.7), rgba(255,255,255,0) 55%),
-    linear-gradient(180deg, var(--yellow-tint), var(--yellow-soft));
+    linear-gradient(180deg, var(--primary-tint), var(--primary-soft));
 }
 .section--warm > .container { position: relative; z-index: 1; }
 /* watermark ตัวโตจาง ๆ ประจำ section (เหมือน .cs__ghost / .cs__artwm) */
@@ -390,16 +394,16 @@ img { max-width: 100%; display: block; }
 .cta {
   position: relative; overflow: hidden; text-align: center;
   border-radius: 40px; padding: 76px 24px; color: var(--ink);
-  border: 1px solid var(--yellow-deep); box-shadow: var(--shadow);
+  border: 1px solid var(--primary-deep); box-shadow: var(--shadow);
   background:
     radial-gradient(58% 62% at 50% 16%, rgba(255,255,255,.6), rgba(255,255,255,0) 70%),
-    linear-gradient(160deg, #FFF3C4 0%, #FFD34D 55%, #FFC400 100%);
+    linear-gradient(160deg, #FFF8F3 0%, #F9DCDD 55%, #F1B9C0 100%);
 }
 .cta::before {
   content: ''; position: absolute; z-index: 0; left: 50%; top: 46%; transform: translate(-50%,-50%);
   width: min(62%, 520px); aspect-ratio: 1; pointer-events: none;
   background: no-repeat center / contain
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600' fill='none' stroke='%238A6500'%3E%3Ccircle cx='300' cy='300' r='150' stroke-opacity='.13' stroke-width='2'/%3E%3Ccircle cx='300' cy='300' r='224' stroke-opacity='.1' stroke-width='1.5'/%3E%3Ccircle cx='300' cy='300' r='292' stroke-opacity='.5' stroke-width='2.4' stroke-dasharray='2 15'/%3E%3C/svg%3E");
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600' fill='none' stroke='%23A50E26'%3E%3Ccircle cx='300' cy='300' r='150' stroke-opacity='.13' stroke-width='2'/%3E%3Ccircle cx='300' cy='300' r='224' stroke-opacity='.1' stroke-width='1.5'/%3E%3Ccircle cx='300' cy='300' r='292' stroke-opacity='.5' stroke-width='2.4' stroke-dasharray='2 15'/%3E%3C/svg%3E");
 }
 .cta__wm {
   position: absolute; z-index: 0; left: 50%; top: 50%; transform: translate(-50%,-50%);
@@ -417,17 +421,17 @@ img { max-width: 100%; display: block; }
 .cta__stamp i { font-style: normal; font-size: .64rem; font-weight: 600; }
 .cta__stamp b { font-size: 2rem; margin-top: 1px; }
 .cta h2 { position: relative; z-index: 1; color: var(--ink); font-size: clamp(1.9rem, 4vw, 2.6rem); }
-.cta p { position: relative; z-index: 1; margin: .9rem auto 1.9rem; max-width: 50ch; color: #5a4800; }
+.cta p { position: relative; z-index: 1; margin: .9rem auto 1.9rem; max-width: 50ch; color: #6B1A24; }
 .cta .hero__cta { position: relative; z-index: 1; }
 .cta .btn--ghost { color: var(--ink); border-color: var(--ink); }
-.cta .btn--ghost:hover { background: var(--ink); color: var(--yellow); border-color: var(--ink); }
+.cta .btn--ghost:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
 
 /* ---------- Footer ---------- */
 .footer { background: var(--dark); color: #b8b8b8; padding: 52px 0 28px; }
 .footer__grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 34px; margin-bottom: 30px; }
 .footer h4 { color: #fff; font-family: 'Kanit'; font-weight: 600; font-size: 1rem; margin-bottom: 1rem; }
 .footer a { color: #b8b8b8; display: block; padding: .22rem 0; }
-.footer a:hover { color: var(--yellow); }
+.footer a:hover { color: var(--primary); }
 .footer__brand { display: flex; align-items: center; gap: .6rem; margin-bottom: .8rem; }
 .footer__brand .brand__logo { width: 38px; height: 38px; }
 .footer__bottom { border-top: 1px solid #2e2e2e; padding-top: 20px; text-align: center; font-size: .85rem; color: #7d7d7d; }
@@ -435,10 +439,10 @@ img { max-width: 100%; display: block; }
 /* ---------- Page header ---------- */
 .pagehead {
   position: relative; overflow: hidden; text-align: center; padding: 76px 0 64px;
-  border-bottom: 1px solid var(--yellow-deep);
+  border-bottom: 1px solid var(--primary-deep);
   background:
     radial-gradient(60% 90% at 12% 0%, rgba(255,255,255,.7), rgba(255,255,255,0) 60%),
-    linear-gradient(180deg, var(--yellow-tint), var(--yellow-soft));
+    linear-gradient(180deg, var(--primary-tint), var(--primary-soft));
 }
 .pagehead > .container { position: relative; z-index: 1; }
 .pagehead .section__wm {
@@ -447,24 +451,24 @@ img { max-width: 100%; display: block; }
 }
 .pagehead h1 { font-size: clamp(2.1rem, 5vw, 3rem); font-weight: 700; }
 .pagehead p { color: var(--ink-soft); margin-top: .5rem; }
-.pagehead .crumbs { color: var(--gold); font-family: 'Kanit'; font-weight: 600; font-size: .85rem; margin-bottom: .7rem; }
+.pagehead .crumbs { color: var(--accent); font-family: 'Kanit'; font-weight: 600; font-size: .85rem; margin-bottom: .7rem; }
 
 /* ==========================================================================
    ลูกเล่นแบบทำมือ
    ========================================================================== */
 .hl {
-  background: var(--yellow); color: var(--ink);
+  background: var(--primary); color: var(--on-primary);
   padding: 0 .12em; border-radius: 3px;
   box-decoration-break: clone; -webkit-box-decoration-break: clone;
 }
-.hl--soft { background: var(--yellow-soft); color: var(--ink); }
+.hl--soft { background: var(--primary-soft); color: var(--ink); }
 .cta .hl, .cta .hl--soft { background: #fff; color: var(--ink); }
 
 .ballot {
   display: inline-grid; grid-auto-flow: column; align-items: center; gap: .5rem;
-  background: var(--yellow); color: var(--ink); padding: .5rem .9rem .5rem .7rem;
+  background: var(--primary); color: var(--on-primary); padding: .5rem .9rem .5rem .7rem;
   border-radius: 10px; transform: rotate(-2.5deg);
-  font-family: 'Kanit'; font-weight: 700; box-shadow: 0 8px 20px rgba(255,196,0,.45);
+  font-family: 'Kanit'; font-weight: 700; box-shadow: 0 8px 20px rgba(200,16,46,.35);
 }
 .ballot b { font-size: 2.6rem; line-height: 1; }
 .ballot span { font-size: .9rem; text-align: left; line-height: 1.15; font-weight: 500; }
@@ -476,8 +480,8 @@ img { max-width: 100%; display: block; }
    ========================================================================== */
 /* หัวข้อส่วน + ลิงก์ "ดูทั้งหมด" ด้านขวา */
 .section__head--row { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; max-width: none; }
-.link-more { font-family: 'Kanit'; font-weight: 600; color: var(--gold); white-space: nowrap; }
-.link-more:hover { color: var(--yellow-deep); }
+.link-more { font-family: 'Kanit'; font-weight: 600; color: var(--accent); white-space: nowrap; }
+.link-more:hover { color: var(--primary-deep); }
 
 /* การ์ดเนื้อหา (แบบข่าว/เรื่องเด่น) */
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 24px; }
@@ -489,19 +493,19 @@ img { max-width: 100%; display: block; }
 .card:hover { transform: translateY(-5px); box-shadow: var(--shadow); border-color: transparent; }
 .card__thumb {
   aspect-ratio: 16 / 10;
-  background: linear-gradient(135deg, var(--yellow), var(--yellow-deep));
-  color: var(--ink); display: grid; place-items: center;
+  background: linear-gradient(135deg, var(--primary), var(--primary-deep));
+  color: var(--on-primary); display: grid; place-items: center;
   font-family: 'Kanit'; font-weight: 700; font-size: 3rem;
 }
 .card__body { padding: 20px 20px 24px; display: flex; flex-direction: column; flex: 1; }
 .card__tag {
-  align-self: flex-start; background: var(--yellow-soft); color: var(--gold);
+  align-self: flex-start; background: var(--primary-soft); color: var(--accent);
   font-family: 'Kanit'; font-weight: 600; font-size: .74rem;
   padding: .2rem .7rem; border-radius: 999px; margin-bottom: .7rem;
 }
 .card h3 { font-size: 1.18rem; margin-bottom: .4rem; }
 .card p { color: var(--ink-soft); font-size: .94rem; flex: 1; }
-.card__more { margin-top: 1rem; font-family: 'Kanit'; font-weight: 600; color: var(--gold); }
+.card__more { margin-top: 1rem; font-family: 'Kanit'; font-weight: 600; color: var(--accent); }
 
 /* แถวการ์ดเลื่อนอัตโนมัติ (หน้าแรก) — กว้างเกือบเต็มจอ */
 .marquee {
@@ -534,7 +538,7 @@ img { max-width: 100%; display: block; }
 .ncard:hover { transform: translateY(-5px); box-shadow: var(--shadow); border-color: transparent; }
 .ncard__thumb {
   position: relative; aspect-ratio: 16 / 9; display: grid; place-items: center; overflow: hidden;
-  background: linear-gradient(135deg, var(--yellow), var(--g, var(--yellow-deep)));
+  background: linear-gradient(135deg, var(--primary), var(--g, var(--primary-deep)));
 }
 .ncard__img { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: cover; }
 .ncard__icon { font-size: 4.4rem; line-height: 1; filter: drop-shadow(0 4px 10px rgba(23,23,23,.2)); }
@@ -545,27 +549,27 @@ img { max-width: 100%; display: block; }
 }
 .ncard__body { padding: 24px 26px 28px; display: flex; flex-direction: column; flex: 1; }
 .ncard__cat {
-  align-self: flex-start; color: var(--gold); font-family: 'Kanit'; font-weight: 700;
+  align-self: flex-start; color: var(--accent); font-family: 'Kanit'; font-weight: 700;
   font-size: .78rem; letter-spacing: .6px; text-transform: uppercase; margin-bottom: .6rem;
 }
 .ncard h3 { font-size: 1.34rem; line-height: 1.4; margin-bottom: .55rem; }
 .ncard p { color: var(--ink-soft); font-size: 1rem; flex: 1; }
-.ncard__more { margin-top: 1.1rem; font-family: 'Kanit'; font-weight: 700; color: var(--gold); }
+.ncard__more { margin-top: 1.1rem; font-family: 'Kanit'; font-weight: 700; color: var(--accent); }
 
 /* ---------- หน้าข่าว: กริดรวมข่าว + รายละเอียด ---------- */
 .news-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 26px; }
 .ncat {
   display: inline-block; margin-bottom: .6rem;
-  background: var(--yellow); color: var(--ink); font-family: 'Kanit'; font-weight: 700;
+  background: var(--primary); color: var(--on-primary); font-family: 'Kanit'; font-weight: 700;
   font-size: .8rem; letter-spacing: .4px; padding: .28rem .9rem; border-radius: 999px;
 }
 .ncat:empty { display: none; }
 .article { max-width: 760px; margin: 0 auto; }
 .article__cover {
   position: relative; aspect-ratio: 16 / 9; overflow: hidden;
-  border-radius: 22px; border: 1px solid var(--yellow-deep); margin-bottom: 30px;
+  border-radius: 22px; border: 1px solid var(--primary-deep); margin-bottom: 30px;
   display: grid; place-items: center;
-  background: linear-gradient(135deg, var(--yellow), var(--g, var(--yellow-deep)));
+  background: linear-gradient(135deg, var(--primary), var(--g, var(--primary-deep)));
 }
 .article__cover .ncard__icon { font-size: 5.5rem; }
 .article__lead {
@@ -588,7 +592,7 @@ img { max-width: 100%; display: block; }
 .team-card__photo img { width: 100%; height: 100%; object-fit: cover; }
 .team-card__body { padding: 14px 16px 18px; }
 .team-card__name { font-family: 'Kanit'; font-weight: 600; font-size: 1rem; }
-.team-card__role { color: var(--gold); font-family: 'Kanit'; font-weight: 600; font-size: .8rem; }
+.team-card__role { color: var(--accent); font-family: 'Kanit'; font-weight: 600; font-size: .8rem; }
 
 /* ฟุตเตอร์คอลัมน์ปุ่ม (แบบ PP) */
 .footer__btns { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
@@ -627,10 +631,10 @@ img { max-width: 100%; display: block; }
    CHARACTER SELECT — โคลนเลย์เอาต์หน้า Animasters (ธีมเหลือง)
    ========================================================================== */
 .cs {
-  --acc: #FFC400;
-  --cream: #F3ECD8;
-  --cream-lo: #EAE0C4;
-  --band: #33291A;
+  --acc: #C8102E;
+  --cream: #F7EEE6;
+  --cream-lo: #EDDCD3;
+  --band: #3A1A1F;
   position: relative; overflow: hidden;
   color: var(--ink); padding: 0;
   background: var(--cream);
@@ -657,14 +661,14 @@ img { max-width: 100%; display: block; }
   writing-mode: vertical-rl; text-orientation: mixed;
   font-family: 'Kanit'; font-weight: 800; letter-spacing: 1px;
   font-size: clamp(3.5rem, 9vw, 7.5rem); line-height: 1;
-  color: rgba(138,101,0,.07); pointer-events: none; user-select: none; white-space: nowrap;
+  color: rgba(165,14,38,.07); pointer-events: none; user-select: none; white-space: nowrap;
 }
 .cs__meta { position: relative; z-index: 1; max-width: 100%; }
 /* ป้ายผู้สมัคร (แนวหาเสียง) */
 .cs__eyebrow {
   display: inline-flex; align-items: center; gap: 6px; margin-bottom: 14px;
   font-family: 'Kanit'; font-weight: 700; font-size: .78rem; letter-spacing: .4px;
-  color: var(--ink); background: var(--yellow);
+  color: var(--on-primary); background: var(--primary);
   padding: .32rem .85rem; border-radius: 999px; box-shadow: var(--shadow-sm);
 }
 .cs__namewrap { display: flex; align-items: flex-end; gap: 12px; flex-wrap: wrap; max-width: 100%; }
@@ -681,23 +685,23 @@ img { max-width: 100%; display: block; }
   background: rgba(23,23,23,.07); color: var(--ink-soft); transition: .15s ease;
 }
 .cs__tab:hover { background: rgba(23,23,23,.12); color: var(--ink); }
-.cs__tab.is-active { background: var(--yellow); color: var(--ink); box-shadow: var(--shadow-sm); }
+.cs__tab.is-active { background: var(--primary); color: var(--on-primary); box-shadow: var(--shadow-sm); }
 
 /* ตัวเลือก: ลูกศร + แถวรูปวงกลม (ตัวที่เลือกใหญ่ยกขึ้นกลาง) */
 .cs__selector { display: flex; align-items: center; gap: 6px; margin-top: 22px; }
 .cs__arrow {
   flex: 0 0 auto; width: 34px; height: 34px; border-radius: 50%; cursor: pointer;
-  background: transparent; color: var(--gold); border: 1.5px solid rgba(138,101,0,.4);
+  background: transparent; color: var(--accent); border: 1.5px solid rgba(165,14,38,.4);
   font-size: 1.2rem; line-height: 1; display: grid; place-items: center; transition: .15s ease;
 }
-.cs__arrow:hover { background: var(--yellow); border-color: var(--yellow); color: var(--ink); }
+.cs__arrow:hover { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
 .cs__rail {
   display: flex; align-items: center; justify-content: center; gap: 20px;
   overflow-x: auto; overflow-y: hidden; padding: 38px 6px 18px; flex: 1; min-width: 0; scrollbar-width: none;
 }
 .cs__rail::-webkit-scrollbar { display: none; }
 .cs__thumb {
-  --acc: #FFC400; position: relative; flex: 0 0 auto; width: 52px; height: 52px;
+  --acc: #C8102E; position: relative; flex: 0 0 auto; width: 52px; height: 52px;
   border-radius: 50%; overflow: hidden; cursor: pointer; padding: 0;
   background: #fff; border: 2px solid #fff; box-shadow: 0 2px 8px rgba(23,23,23,.14);
   filter: grayscale(.4) brightness(.97); transition: transform .18s ease, filter .18s ease, box-shadow .18s ease;
@@ -709,7 +713,7 @@ img { max-width: 100%; display: block; }
   filter: none; transform: translateY(-12px) scale(1.42);
   box-shadow: 0 0 0 3px var(--acc), 0 10px 20px -6px rgba(23,23,23,.4);
 }
-.cs__caption { margin-top: 6px; text-align: center; font-family: 'Kanit'; font-weight: 600; color: var(--gold); min-height: 1.4em; }
+.cs__caption { margin-top: 6px; text-align: center; font-family: 'Kanit'; font-weight: 600; color: var(--accent); min-height: 1.4em; }
 
 /* ---------- บล็อกกลุ่มด้านล่างสุด (บนแถบน้ำตาลเข้ม) ---------- */
 .cs__group { position: relative; z-index: 1; }
@@ -722,9 +726,9 @@ img { max-width: 100%; display: block; }
   border-radius: 64px 0 0 64px;
   background:
     radial-gradient(56% 50% at 50% 40%, rgba(255,255,255,.92), rgba(255,255,255,0) 72%),
-    radial-gradient(130% 120% at 50% 44%, rgba(138,101,0,0) 58%, rgba(138,101,0,.15) 100%),
-    linear-gradient(160deg, #FBF5DE 0%, #F6ECC4 60%, #F0E2AE 100%);
-  border-left: 1px solid rgba(138,101,0,.25);
+    radial-gradient(130% 120% at 50% 44%, rgba(165,14,38,0) 58%, rgba(165,14,38,.15) 100%),
+    linear-gradient(160deg, #FFF8F3 0%, #F8E6E0 60%, #F1D2CE 100%);
+  border-left: 1px solid rgba(165,14,38,.25);
   box-shadow: -22px 0 60px rgba(23,23,23,.12);
 }
 /* วงแหวนซ้อน + จุดลอย หลังตัวคน */
@@ -732,11 +736,11 @@ img { max-width: 100%; display: block; }
   position: absolute; z-index: 1; left: 50%; top: 43%; transform: translate(-50%, -50%);
   width: min(78%, 600px); aspect-ratio: 1; pointer-events: none;
   background: no-repeat center / contain
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600' fill='none' stroke='%238A6500'%3E%3Ccircle cx='300' cy='300' r='150' stroke-opacity='.13' stroke-width='2'/%3E%3Ccircle cx='300' cy='300' r='224' stroke-opacity='.1' stroke-width='1.5'/%3E%3Ccircle cx='300' cy='300' r='292' stroke-opacity='.55' stroke-width='2.4' stroke-dasharray='2 15'/%3E%3C/svg%3E");
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600' fill='none' stroke='%23A50E26'%3E%3Ccircle cx='300' cy='300' r='150' stroke-opacity='.13' stroke-width='2'/%3E%3Ccircle cx='300' cy='300' r='224' stroke-opacity='.1' stroke-width='1.5'/%3E%3Ccircle cx='300' cy='300' r='292' stroke-opacity='.55' stroke-width='2.4' stroke-dasharray='2 15'/%3E%3C/svg%3E");
 }
 .cs__deco::before, .cs__deco::after { content: ''; position: absolute; border-radius: 50%; }
-.cs__deco::before { width: 14px; height: 14px; top: 8%; right: 8%; background: var(--yellow-deep); opacity: .5; box-shadow: 0 0 0 7px rgba(232,168,0,.12); }
-.cs__deco::after { width: 9px; height: 9px; bottom: 16%; left: 6%; background: var(--gold); opacity: .4; box-shadow: 0 0 0 5px rgba(138,101,0,.1); }
+.cs__deco::before { width: 14px; height: 14px; top: 8%; right: 8%; background: var(--primary-deep); opacity: .5; box-shadow: 0 0 0 7px rgba(158,11,34,.12); }
+.cs__deco::after { width: 9px; height: 9px; bottom: 16%; left: 6%; background: var(--accent); opacity: .4; box-shadow: 0 0 0 5px rgba(165,14,38,.1); }
 /* watermark ชื่อเล่นตัวโตแนวตั้งริมซ้ายของฉาก */
 .cs__artwm {
   position: absolute; z-index: 0; left: 7%; top: clamp(100px, calc(11vh + 12px), 140px);
@@ -765,21 +769,21 @@ img { max-width: 100%; display: block; }
   transform-origin: bottom center;
   -webkit-mask: var(--m) bottom center / contain no-repeat;
           mask: var(--m) bottom center / contain no-repeat;
-  background: linear-gradient(180deg, var(--acc), var(--yellow-deep));
+  background: linear-gradient(180deg, var(--acc), var(--primary-deep));
   opacity: .34; filter: blur(1.5px);
 }
 .cs__artimg .ph { display: grid; place-items: center; height: 100%; font-family: 'Kanit'; font-weight: 700; font-size: 6rem; color: var(--acc); }
 /* CTA มุมขวาบน (แทน "Hello, please Login") */
 .cs__hello { position: absolute; z-index: 3; top: 104px; right: 48px; font-family: 'Kanit'; font-weight: 600; color: var(--ink-soft); font-size: .96rem; }
-.cs__hello b { color: var(--yellow-deep); font-weight: 800; }
+.cs__hello b { color: var(--primary-deep); font-weight: 800; }
 /* สติกเกอร์หาเสียง "กา เบอร์ 1" มุมซ้ายบนของฉาก (เอียงเหมือนสติกเกอร์แปะโปสเตอร์) */
 .cs__sticker {
   position: absolute; z-index: 3; bottom: 150px; left: 88px;
   display: grid; place-items: center; text-align: center;
   width: 96px; height: 96px; border-radius: 50%;
-  background: var(--yellow); color: var(--ink);
+  background: var(--primary); color: var(--on-primary);
   font-family: 'Kanit'; font-weight: 700; line-height: 1;
-  border: 2px dashed rgba(26,26,26,.5); box-shadow: 0 8px 20px rgba(23,23,23,.25);
+  border: 2px dashed rgba(255,255,255,.6); box-shadow: 0 8px 20px rgba(23,23,23,.25);
   transform: rotate(-10deg);
 }
 .cs__sticker i { font-style: normal; font-size: .72rem; font-weight: 700; letter-spacing: .3px; }
@@ -793,11 +797,11 @@ img { max-width: 100%; display: block; }
   box-shadow: 0 14px 30px rgba(23,23,23,.3); transition: transform .16s ease;
 }
 .cs__clip:hover { transform: translateY(-3px); }
-.cs__play { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: var(--yellow); color: var(--ink); font-size: .82rem; padding-left: 3px; }
+.cs__play { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: var(--primary); color: var(--on-primary); font-size: .82rem; padding-left: 3px; }
 .cs__cliptx { font-family: 'Kanit'; font-weight: 500; font-size: .8rem; line-height: 1.3; }
 .cs__cliptx b { font-weight: 700; }
 /* หมายเหตุมุมขวาล่าง */
-.cs__note { position: absolute; z-index: 3; right: 48px; bottom: 30px; font-size: .74rem; color: var(--gold); opacity: .85; }
+.cs__note { position: absolute; z-index: 3; right: 48px; bottom: 30px; font-size: .74rem; color: var(--accent); opacity: .85; }
 
 /* full-bleed: รูปชิดขอบจอ + สูงเต็มจอในโหมด fullpage */
 .cs.panel { padding: 0; }
@@ -842,13 +846,13 @@ body.fp-on .fp-nav {
 }
 .fp-dot {
   width: 13px; height: 13px; border-radius: 50%; cursor: pointer; padding: 0;
-  background: transparent; border: 2px solid var(--yellow-deep);
+  background: transparent; border: 2px solid var(--primary-deep);
   transition: background .2s ease, transform .2s ease, box-shadow .2s ease;
 }
-.fp-dot:hover { background: var(--yellow); }
+.fp-dot:hover { background: var(--primary); }
 .fp-dot.is-active {
-  background: var(--yellow); border-color: var(--yellow);
-  transform: scale(1.45); box-shadow: 0 0 0 4px rgba(255,196,0,.22);
+  background: var(--primary); border-color: var(--primary);
+  transform: scale(1.45); box-shadow: 0 0 0 4px rgba(200,16,46,.22);
 }
 
 /* ---------- Responsive ---------- */
@@ -878,3 +882,126 @@ body.fp-on .fp-nav {
   .policy__badge { width: 46px; height: 46px; font-size: 1.2rem; }
   .modal__box { padding: 28px 20px 22px; }
 }
+
+/* ==========================================================================
+   INTRO (หน้าแรก) — 1) mask transition รูปหัวใจ  2) kinetic typography ชื่อพรรค
+   3) เจาะรูหัวใจขยายออก เผยหน้าเว็บ · คุมเวลาด้วย js/intro.js
+   แสดงเมื่อ <html> มีคลาส .intro-on (ตั้งจากสคริปต์เล็ก ๆ ใน <head> ของ index.html)
+   ========================================================================== */
+.intro { display: none; }
+html.intro-on { overflow: hidden; }
+html.intro-on .hero * { animation-play-state: paused !important; }  /* รอ intro จบค่อยเล่นแอนิเมชันหน้าแรก */
+html.intro-on.intro-reveal .hero * { animation-play-state: running !important; }
+html.intro-on:not(.intro-go) .intro * { animation-play-state: paused !important; }  /* รอฟอนต์ (js/intro.js) */
+
+html.intro-on .intro {
+  --heart: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 90'%3E%3Cpath d='M50 88C20 66 0 48 0 26 0 11 11 0 26 0c11 0 19 6 24 15C55 6 63 0 74 0c15 0 26 11 26 26 0 22-20 40-50 62z'/%3E%3C/svg%3E");
+  display: grid; place-items: center;
+  position: fixed; inset: 0; z-index: 1000; overflow: hidden;
+  background: var(--cream); cursor: pointer;
+}
+
+/* 1) หัวใจแดงขยายจากกลางจอจนเต็ม (mask transition) */
+.intro__fill {
+  position: absolute; inset: 0;
+  background: radial-gradient(120% 90% at 50% 40%, #D7193A 0%, var(--primary) 45%, #7E0A1D 100%);
+  -webkit-mask: var(--heart) center / 0% no-repeat;
+          mask: var(--heart) center / 0% no-repeat;
+  animation: introHeart 1.05s cubic-bezier(.7,0,.25,1) .15s forwards;
+}
+@keyframes introHeart {
+  0%   { -webkit-mask-size: 0%;    mask-size: 0%; }
+  35%  { -webkit-mask-size: 26%;   mask-size: 26%; }   /* หยุดเต้นเป็นหัวใจแป๊บหนึ่ง */
+  50%  { -webkit-mask-size: 22%;   mask-size: 22%; }
+  100% { -webkit-mask-size: 3200%; mask-size: 3200%; }
+}
+
+/* วงแหวนเงิน (โซ่ในโลโก้) หมุนช้า ๆ หลังตัวอักษร */
+.intro__ring {
+  position: absolute; left: 50%; top: 50%; width: min(78vmin, 620px); aspect-ratio: 1;
+  border-radius: 50%; border: 2px dashed rgba(195,200,206,.55);
+  transform: translate(-50%,-50%) scale(.6); opacity: 0;
+  animation: introRing 1s ease-out 1s forwards, introSpin 18s linear 1s infinite;
+}
+.intro__ring--2 { width: min(92vmin, 740px); border-style: dotted; border-width: 3px; animation-delay: 1.15s, 1.15s; animation-direction: normal, reverse; }
+@keyframes introRing { to { opacity: 1; transform: translate(-50%,-50%) scale(1); } }
+@keyframes introSpin { to { rotate: 360deg; } }
+
+/* 2) kinetic typography */
+.intro__type { position: relative; z-index: 2; text-align: center; color: #fff; line-height: 1; padding: 0 16px; }
+.intro__party {
+  display: block; font-family: 'Kanit'; font-weight: 600; letter-spacing: .12em; font-size: clamp(.9rem, 1.8vw, 1.15rem);
+  color: var(--cream); opacity: 0; transform: translateY(10px); margin-bottom: .6em;
+  animation: introUp .5s ease-out .95s forwards;
+}
+.intro__just { display: block; font-family: 'Dancing Script', cursive; font-weight: 700; font-size: clamp(4.4rem, 15vw, 10.5rem); color: var(--cream); }
+.intro__just span {
+  display: inline-block; opacity: 0;
+  transform: translateY(-90%) rotate(-28deg) scale(.4);
+  animation: introDrop .7s cubic-bezier(.34,1.56,.64,1) forwards;
+  animation-delay: calc(1.05s + var(--i) * .08s);
+}
+@keyframes introDrop { to { opacity: 1; transform: none; } }
+
+.intro__foru {
+  display: flex; justify-content: center; align-items: baseline; gap: .08em; margin-top: -.08em;
+  font-family: 'Kanit'; font-weight: 800; font-size: clamp(2.6rem, 9vw, 6.4rem); letter-spacing: .02em;
+}
+.intro__foru span {
+  display: inline-block; opacity: 0;
+  transform: translateX(60%) skewX(-18deg); filter: blur(6px);
+  animation: introSlide .5s cubic-bezier(.2,.8,.2,1) forwards;
+  animation-delay: calc(1.45s + var(--i) * .06s);
+}
+@keyframes introSlide { to { opacity: 1; transform: none; filter: none; } }
+/* ตัว U เด้งใหญ่ แล้วเต้นตุบเหมือนหัวใจ */
+.intro__foru .intro__u {
+  margin-left: .25em; color: #fff; text-shadow: 0 0 0 transparent;
+  transform: scale(3.2); filter: blur(8px);
+  animation: introPop .55s cubic-bezier(.34,1.56,.64,1) 1.75s forwards, introBeat .9s ease-in-out 2.3s 1;
+}
+@keyframes introPop  { to { opacity: 1; transform: scale(1); filter: none; } }
+@keyframes introBeat { 0%,100% { transform: scale(1); } 20% { transform: scale(1.18); } 40% { transform: scale(.96); } 60% { transform: scale(1.08); } }
+
+.intro__tag { display: flex; justify-content: center; gap: .6em; margin-top: .75em; font-family: 'Kanit'; font-weight: 600; font-size: clamp(1.05rem, 2.6vw, 1.6rem); }
+.intro__tag > span { display: inline-block; overflow: hidden; padding: .1em .15em; }
+.intro__tag > span > b { display: inline-block; font-weight: 600; opacity: 0; transform: translateY(110%); animation: introRise .55s cubic-bezier(.2,.8,.2,1) forwards; }
+.intro__tag > span:nth-child(1) > b { animation-delay: 2.05s; }
+.intro__tag > span:nth-child(2) > b { animation-delay: 2.2s; color: #FFD3DA; }
+@keyframes introRise { to { opacity: 1; transform: none; } }
+@keyframes introUp   { to { opacity: 1; transform: none; } }
+
+.intro__skip {
+  position: absolute; z-index: 3; right: 20px; bottom: 20px;
+  background: rgba(255,255,255,.14); color: #fff; border: 1px solid rgba(255,255,255,.4);
+  font-family: 'Kanit'; font-weight: 600; font-size: .85rem; padding: .45rem 1rem; border-radius: 999px; cursor: pointer;
+  opacity: 0; animation: introUp .4s ease-out 1.2s forwards;
+}
+.intro__skip:hover { background: rgba(255,255,255,.26); }
+
+/* 3) ออก: แผ่นแดง (SVG) เจาะรูหัวใจตรงกลาง แล้วขยายรูจนเห็นหน้าเว็บทั้งหมด */
+.intro__veil { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; display: none; }
+.intro__hole { transform-box: fill-box; transform-origin: 50% 50%; transform: scale(0); }
+html.intro-on .intro.intro--out { background: transparent; pointer-events: none; }
+.intro--out .intro__fill, .intro--out .intro__ring, .intro--out .intro__skip { display: none; }
+.intro--out .intro__veil { display: block; }
+.intro--out .intro__hole { animation: introHole .85s cubic-bezier(.7,0,.25,1) forwards; }
+@keyframes introHole { to { transform: scale(34); } }
+.intro--out .intro__type { transition: transform .85s cubic-bezier(.7,0,.25,1), opacity .6s; transform: scale(1.6); opacity: 0; }
+
+/* ==========================================================================
+   SCROLL TRANSITIONS (หน้าแรก) — แต่ละส่วนเปลี่ยนตามการเลื่อน (js/scrollfx.js ตั้ง --enter / --leave)
+   ส่วนที่กำลังเข้า: ขยายจากการ์ดมุมโค้งจนเต็มจอ (clip-path mask)
+   ส่วนที่กำลังออก: ย่อลงและจางเล็กน้อย เห็นพื้นแดงเข้มด้านหลัง
+   ========================================================================== */
+html.sfx body { background: #2A0A11; }
+html.sfx .panel {
+  --e: calc(1 - var(--enter, 1));
+  clip-path: inset(calc(var(--e) * 9%) calc(var(--e) * 6%) 0 round calc(var(--e) * 64px) calc(var(--e) * 64px) 0 0);
+  transform: scale(calc(1 - var(--leave, 0) * .1));
+  transform-origin: 50% 100%;
+  opacity: calc(1 - var(--leave, 0) * .55);
+  will-change: transform, clip-path;
+}
+html.sfx .panel > .container,
+html.sfx .panel > .cs__wrap { transform: translateY(calc(var(--e) * 70px)); }

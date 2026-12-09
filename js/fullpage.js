@@ -72,17 +72,19 @@
   }
 
   // ---- หมุนเมาส์ ----
+  const introOn = () => document.documentElement.classList.contains('intro-on');
+
   function onWheel(e) {
     if (!enabled) return;
     e.preventDefault();
-    if (animating) return;
+    if (animating || introOn()) return;
     if (e.deltaY > 14) goTo(current + 1);
     else if (e.deltaY < -14) goTo(current - 1);
   }
 
   // ---- คีย์บอร์ด ----
   function onKey(e) {
-    if (!enabled) return;
+    if (!enabled || introOn()) return;
     if (e.key === 'ArrowDown' || e.key === 'PageDown' || e.key === ' ') {
       e.preventDefault(); goTo(current + 1);
     } else if (e.key === 'ArrowUp' || e.key === 'PageUp') {
@@ -98,7 +100,7 @@
   let touchY = null;
   function onTouchStart(e) { if (enabled) touchY = e.touches[0].clientY; }
   function onTouchMove(e) {
-    if (!enabled || animating || touchY === null) return;
+    if (!enabled || animating || touchY === null || introOn()) return;
     const dy = touchY - e.touches[0].clientY;
     if (Math.abs(dy) > 44) { e.preventDefault(); goTo(current + (dy > 0 ? 1 : -1)); touchY = null; }
   }
