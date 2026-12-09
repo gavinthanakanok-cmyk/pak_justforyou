@@ -1000,13 +1000,55 @@ body.fp-on .panel--footer { min-height: 0; }
   .pagehead { padding: 64px 0 44px; }
 }
 
+/* ==========================================================================
+   MOBILE & TABLET — ผลจากทดสอบ 36 ขนาดจอ (iPhone / Galaxy / Pixel / Xiaomi / iPad / Galaxy Tab)
+   ========================================================================== */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }   /* iPhone ไม่ขยายตัวอักษรเองตอนหมุนจอ */
+body { -webkit-tap-highlight-color: rgba(200,16,46,.15); }
+.nav { -webkit-backdrop-filter: saturate(1.4) blur(14px); }            /* Safari รุ่นเก่าต้องมี -webkit- */
+.modal__backdrop { -webkit-backdrop-filter: blur(3px); }
+
+/* ตัวอักษรเล็กสุด 12px */
+.brand__tag, .person__ready, .cs__sticker i { font-size: .75rem; }
+.pcard__num, .cs__note { font-size: .78rem; }
+/* ลิงก์ breadcrumb กดง่ายขึ้นบนจอสัมผัส */
+.crumbs a { display: inline-block; padding: .35rem 0; }
+
+/* ทีมงาน: ป้ายแท็บไม่ตัดบรรทัด · แถวรูปไม่ถูกตัดซ้ายเมื่อจอแคบ (auto margin แทน justify center) */
+.cs__tab { white-space: nowrap; }
+.cs__rail { justify-content: flex-start; }
+.cs__rail > :first-child { margin-left: auto; }
+.cs__rail > :last-child { margin-right: auto; }
+
+/* จอใหญ่: ส่วนทีมงานสูงเต็มจอ ใช้ svh (ไม่รวมแถบที่อยู่ของ Safari/Chrome มือถือ) */
+@media (min-width: 901px) {
+  .cs.panel .cs__wrap { min-height: 100vh; min-height: 100svh; }
+}
+@media (max-width: 480px) {
+  .cs__tabs { gap: 6px; }
+  .cs__tab { padding: .5rem .95rem; font-size: .88rem; }
+  .cs__sticker { width: 70px; height: 70px; }
+  .cs__sticker b { font-size: 1.9rem; }
+  .cs__hello { display: none; }
+}
+@media (max-width: 360px) {
+  .cs__tab { padding: .45rem .75rem; font-size: .84rem; }
+}
+/* มือถือแนวนอน (จอเตี้ย): หัวข้อไม่ล้นจอ · รูปทีมงานสูงพอ */
+@media (orientation: landscape) and (max-height: 540px) {
+  .hero--cover { padding: 96px 0 56px; }
+  .hero .poster-h1 { font-size: clamp(2.2rem, 13vh, 3.8rem); }
+  .hero__lead { margin: .8rem 0 1.4rem; }
+  .cs__art { height: 82vh; }
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
   .features { grid-template-columns: repeat(2, 1fr); }
   .stats .container { grid-template-columns: repeat(2, 1fr); row-gap: 30px; }
   .footer__grid { grid-template-columns: 1fr 1fr; }
 }
-@media (max-width: 640px) {
+@media (max-width: 720px) {
   .nav__toggle { display: flex; }
   .nav__links {
     position: absolute; top: 74px; left: 0; right: 0;
@@ -1037,7 +1079,7 @@ body.fp-on .panel--footer { min-height: 0; }
 html.intro-on { overflow: hidden; }
 html.intro-on .hero * { animation-play-state: paused !important; }  /* รอ intro จบค่อยเล่นแอนิเมชันหน้าแรก */
 html.intro-on.intro-reveal .hero * { animation-play-state: running !important; }
-html.intro-on:not(.intro-go) .intro * { animation-play-state: paused !important; }  /* รอฟอนต์ (js/intro.js) */
+html.intro-on:not(.intro-go) .intro__type * { animation-play-state: paused !important; }  /* รอฟอนต์ (js/intro.js) */
 
 html.intro-on .intro {
   --heart: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 90'%3E%3Cpath d='M50 88C20 66 0 48 0 26 0 11 11 0 26 0c11 0 19 6 24 15C55 6 63 0 74 0c15 0 26 11 26 26 0 22-20 40-50 62z'/%3E%3C/svg%3E");
@@ -1150,3 +1192,9 @@ html.sfx .panel {
 }
 html.sfx .panel > .container,
 html.sfx .panel > .cs__wrap { transform: translateY(calc(var(--e) * 70px)); }
+
+/* intro บนมือถือแนวนอน (จอเตี้ย): ย่อชื่อพรรคตามความสูงจอ */
+@media (orientation: landscape) and (max-height: 540px) {
+  .intro__just { font-size: clamp(3.4rem, 24vh, 7rem); }
+  .intro__foru { font-size: clamp(2rem, 14vh, 4.2rem); }
+}

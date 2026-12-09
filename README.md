@@ -19,8 +19,8 @@ python -m http.server 8000
 ```
 
 ## เว็บจริง (GitHub Pages)
-- เว็บ: https://gavinthanakanok-cmyk.github.io/kaomai-party/
-- โค้ด: https://github.com/gavinthanakanok-cmyk/kaomai-party
+- เว็บ: https://gavinthanakanok-cmyk.github.io/pak_justforyou/
+- โค้ด: https://github.com/gavinthanakanok-cmyk/pak_justforyou
 
 ### วิธีอัปเดตเว็บ
 แก้ไฟล์ตามปกติ แล้วรันในโฟลเดอร์นี้:
@@ -56,3 +56,10 @@ git push
 - ลิงก์โซเชียลใน footer
 
 > มี project agent `party-web` ใน `.claude/agents/` ช่วยแก้ไข/พัฒนาเว็บนี้ต่อได้
+
+## รองรับมือถือ / แท็บเล็ต
+ทดสอบแล้ว 36 ขนาดจอ (จำลองใน Chromium พร้อมโหมดสัมผัส): iPhone SE → 16 Pro Max, Galaxy S24/S24+/Ultra, A15/A55,
+Z Flip 6, Z Fold 6 (พับ/กาง), Pixel 8/9 Pro XL, Redmi Note 13, OPPO/vivo, จอเล็ก 320px,
+iPad mini / iPad 10 / iPad Air / iPad Pro 11 & 13 และ Galaxy Tab S9 — ทั้งแนวตั้งและแนวนอน
+- จอ ≤ 720px ใช้เมนู ☰ · จอสัมผัส (มือถือ/iPad) เลื่อนปกติ ไม่ใช้โหมดเลื่อนทีละหน้า (ใช้เฉพาะคอมที่มีเมาส์)
+- กฎเฉพาะมือถือ/แท็บเล็ตอยู่ในบล็อก `MOBILE & TABLET` ของ `css/style.css`

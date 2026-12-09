@@ -15,7 +15,7 @@
   }
 
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const mq = window.matchMedia('(min-width: 901px)');
+  const mq = window.matchMedia('(min-width: 901px) and (hover: hover) and (pointer: fine)');
 
   let enabled = false;
   let current = 0;
