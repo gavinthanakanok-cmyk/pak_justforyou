@@ -123,6 +123,12 @@ img { max-width: 100%; display: block; }
 .hero h1 .accent { color: var(--gold); }
 .hero--cover h1 .accent { color: #FFE08A; }
 .hero__lead { font-size: 1.15rem; color: var(--ink-soft); margin: 1.1rem 0 2rem; max-width: 48ch; }
+/* ความหมายชื่อพรรค (ใต้หัวข้อหน้าแรก) */
+.hero__meaning {
+  margin: 1rem 0 0; font-family: 'Kanit'; font-size: 1.05rem; color: #FFE08A;
+  animation: fadeUp .7s .22s both;
+}
+.hero__meaning b { color: #fff; font-weight: 600; }
 .hero__cta { display: flex; gap: 1rem; flex-wrap: wrap; }
 .blink { animation: none; }
 

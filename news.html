@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>พรรคก้าวใหม่ — ข่าวสาร</title>
-  <meta name="description" content="ข่าวสารและความเคลื่อนไหวของพรรคก้าวใหม่ เลือกตั้งประธานนักเรียน" />
+  <title>พรรค Just for u — ข่าวสาร</title>
+  <meta name="description" content="ข่าวสารและความเคลื่อนไหวของพรรค Just for u เลือกตั้งประธานนักเรียน" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Press+Start+2P&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -16,9 +16,9 @@
   <header class="nav">
     <div class="container nav__inner">
       <a class="brand" href="index.html">
-        <span class="brand__logo">ก</span>
+        <span class="brand__logo">J</span>
         <span>
-          <span class="brand__name">พรรคก้าวใหม่</span><br />
+          <span class="brand__name">พรรค Just for u</span><br />
           <span class="brand__tag">เบอร์ 1 · เลือกตั้งประธานนักเรียน</span>
         </span>
       </a>
@@ -55,8 +55,8 @@
       <div class="footer__grid">
         <div>
           <div class="footer__brand">
-            <span class="brand__logo">ก</span>
-            <span class="brand__name" style="color:#fff;">พรรคก้าวใหม่</span>
+            <span class="brand__logo">J</span>
+            <span class="brand__name" style="color:#fff;">พรรค Just for u</span>
           </div>
           <p>เลือกตั้งประธานนักเรียน · โรงเรียนของเรา</p>
           <p style="margin-top:10px;">ติดตามเรา:
@@ -78,12 +78,12 @@
           <a href="members.html" class="btn btn--ghost" style="color:#fff;border-color:#fff;">รู้จักทีมงาน</a>
         </div>
       </div>
-      <div class="footer__bottom">© 2569 พรรคก้าวใหม่ · จัดทำเพื่อการเลือกตั้งประธานนักเรียน โรงเรียนของเรา</div>
+      <div class="footer__bottom">© 2569 พรรค Just for u · จัดทำเพื่อการเลือกตั้งประธานนักเรียน โรงเรียนของเรา</div>
     </div>
   </footer>
 
   <script src="js/main.js"></script>
-  <script src="js/news-data.js?v=3"></script>
+  <script src="js/news-data.js?v=4"></script>
   <script>
     // ---- การ์ดข่าว (ใช้ทั้งกริดรวมข่าว และข่าวที่เกี่ยวข้อง) ----
     const thumbHTML = n => n.image
@@ -115,7 +115,7 @@
 
     if (news) {
       // ---------- โหมดรายละเอียดข่าว ----------
-      document.title = `${news.title} — ข่าวสารพรรคก้าวใหม่`;
+      document.title = `${news.title} — ข่าวสารพรรค Just for u`;
       crumbs.innerHTML = `<a href="index.html">หน้าหลัก</a> / <a href="news.html">ข่าวสาร</a> / ${news.cat}`;
       phCat.textContent = news.cat;
       phTitle.textContent = news.title;
@@ -142,7 +142,7 @@
     } else {
       // ---------- โหมดรวมข่าวทั้งหมด ----------
       phTitle.textContent = 'ข่าวสารทั้งหมด';
-      phMeta.textContent = 'อัปเดตความเคลื่อนไหวและกิจกรรมของพรรคก้าวใหม่';
+      phMeta.textContent = 'อัปเดตความเคลื่อนไหวและกิจกรรมของพรรค Just for u';
       body.innerHTML = `<div class="news-grid">${NEWS.map(ncardHTML).join('')}</div>`;
     }
   </script>

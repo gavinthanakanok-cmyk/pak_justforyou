@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>พรรคก้าวใหม่ — รายละเอียดนโยบาย</title>
+  <title>พรรค Just for u — รายละเอียดนโยบาย</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Press+Start+2P&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -15,9 +15,9 @@
   <header class="nav">
     <div class="container nav__inner">
       <a class="brand" href="index.html">
-        <span class="brand__logo">ก</span>
+        <span class="brand__logo">J</span>
         <span>
-          <span class="brand__name">พรรคก้าวใหม่</span><br />
+          <span class="brand__name">พรรค Just for u</span><br />
           <span class="brand__tag">เบอร์ 1 · เลือกตั้งประธานนักเรียน</span>
         </span>
       </a>
@@ -53,8 +53,8 @@
       <div class="footer__grid">
         <div>
           <div class="footer__brand">
-            <span class="brand__logo">ก</span>
-            <span class="brand__name" style="color:#fff;">พรรคก้าวใหม่</span>
+            <span class="brand__logo">J</span>
+            <span class="brand__name" style="color:#fff;">พรรค Just for u</span>
           </div>
           <p>เลือกตั้งประธานนักเรียน · โรงเรียนของเรา</p>
           <p style="margin-top:10px;">ติดตามเรา:
@@ -75,12 +75,12 @@
           <a href="members.html" class="btn btn--ghost" style="color:#fff;border-color:#fff;">รู้จักทีมงาน</a>
         </div>
       </div>
-      <div class="footer__bottom">© 2569 พรรคก้าวใหม่ · จัดทำเพื่อการเลือกตั้งประธานนักเรียน โรงเรียนของเรา</div>
+      <div class="footer__bottom">© 2569 พรรค Just for u · จัดทำเพื่อการเลือกตั้งประธานนักเรียน โรงเรียนของเรา</div>
     </div>
   </footer>
 
   <script src="js/main.js"></script>
-  <script src="js/policies-data.js"></script>
+  <script src="js/policies-data.js?v=2"></script>
   <script>
     const params = new URLSearchParams(location.search);
     const id  = parseInt(params.get('id'), 10);
@@ -96,7 +96,7 @@
           <p style="margin-top:18px"><a class="btn btn--primary" href="policies.html">‹ กลับไปหน้านโยบาย</a></p>
         </div>`;
     } else {
-      document.title = `พรรคก้าวใหม่ — ${p.title}`;
+      document.title = `พรรค Just for u — ${p.title}`;
       crumb.textContent = `นโยบายที่ ${p.id}`;
       const prev = POLICIES.find(x => x.id === p.id - 1);
       const next = POLICIES.find(x => x.id === p.id + 1);
