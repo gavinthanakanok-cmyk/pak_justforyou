@@ -7,8 +7,8 @@
   <meta name="description" content="พรรค Just for u พร้อมสร้างโรงเรียนที่ดีกว่าเดิม เลือกตั้งประธานนักเรียน" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Kanit:wght@400;500;600;700;800&family=Press+Start+2P&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=jfu1" />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Noto+Sans+Thai:wdth,wght@62.5..100,100..900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=m1" />
   <script>
     /* intro: เล่นเมื่อเปิดเว็บเข้ามาใหม่หรือรีเฟรช · ไม่เล่นเมื่อกดกลับมาหน้าแรกจากหน้าอื่นในเว็บ · บังคับเล่น: ?intro */
     (function () {
@@ -76,7 +76,7 @@
   <section class="hero hero--cover panel">
     <div class="container hero__inner">
       <span class="ballot"><b>1</b><span>เบอร์<br>พรรค Just for u</span></span>
-      <h1 class="poster-h1">คิดเพื่อคุณ<br><span class="hl">ทำเพื่อคุณ</span></h1>
+      <h1 class="poster-h1">คิดเพื่อคุณ<br>ทำเพื่อคุณ</h1>
       <p class="hero__meaning"><b>Just for u (จัสฟอร์ยู)</b> — จัดตั้งเพื่อพวกคุณ และคุณเท่านั้น</p>
       <p class="hero__lead">
         พวกเรามุ่งมั่นเป็นตัวแทนรับฟังเสียงนักเรียน พัฒนาคุณภาพชีวิต
@@ -91,14 +91,12 @@
 
   <!-- ===== ข่าวสาร (แถบเลื่อนอัตโนมัติ) ===== -->
   <section class="section panel section--warm news-sec">
-    <span class="section__wm" aria-hidden="true">ข่าวสาร</span>
     <div class="container">
       <div class="section__head section__head--row">
         <div>
-          <span class="kicker">อัปเดต</span>
           <h2>ข่าวสารพรรค</h2>
         </div>
-        <a href="news.html" class="link-more">ดูทั้งหมด →</a>
+        <a href="news.html" class="link-more">ดูทั้งหมด</a>
       </div>
       <div class="marquee marquee--news">
         <div class="marquee__track" id="newsCards"><!-- สร้างจาก js/news-data.js --></div>
@@ -107,15 +105,13 @@
   </section>
 
   <!-- ===== นโยบายเด่น (การ์ดเนื้อหา) ===== -->
-  <section class="section panel section--warm">
-    <span class="section__wm" aria-hidden="true">นโยบาย</span>
+  <section class="section panel section--warm pol-sec">
     <div class="container">
       <div class="section__head section__head--row">
         <div>
-          <span class="kicker">นโยบาย</span>
           <h2>สิ่งที่เราจะลงมือทำ</h2>
         </div>
-        <a href="policies.html" class="link-more">ดูทั้งหมด →</a>
+        <a href="policies.html" class="link-more">ดูทั้งหมด</a>
       </div>
       <div class="marquee">
         <div class="marquee__track" id="policyCards"><!-- สร้างจาก js/policies-data.js --></div>
@@ -180,14 +176,12 @@
   </section>
 
   <!-- ===== ปิดท้าย ===== -->
-  <section class="section panel section--warm">
+  <section class="section panel section--warm cta-sec">
     <div class="container">
       <div class="cta">
-        <span class="cta__wm" aria-hidden="true">เบอร์ 1</span>
-        <span class="cta__stamp" aria-hidden="true"><i>กา</i><b>1</b></span>
-        <h2>วันเลือกตั้ง กากบาท<span class="hl">เบอร์ 1</span></h2>
+        <h2>วันเลือกตั้ง<br>กากบาทเบอร์ 1</h2>
         <p>อ่านให้จบก่อนตัดสินใจก็ได้ เราไม่กลัวถูกตรวจสอบ เพราะทุกอย่างเราตั้งใจทำจริง</p>
-        <div class="hero__cta" style="justify-content:center;">
+        <div class="hero__cta">
           <a href="policies.html" class="btn btn--ghost">ดูนโยบายทั้งหมด</a>
           <a href="members.html" class="btn btn--ghost">รู้จักพวกเรา</a>
         </div>
@@ -229,7 +223,7 @@
 
   <script src="js/main.js"></script>
   <script src="js/policies-data.js?v=2"></script>
-  <script src="js/news-data.js?v=4"></script>
+  <script src="js/news-data.js?v=5"></script>
   <script src="js/members-data.js?v=5"></script>
   <script>
     // การ์ดนโยบายเด่น (แสดง 10 นโยบายแรก เลื่อนอัตโนมัติวนไม่รู้จบ)
@@ -240,7 +234,7 @@
           <span class="card__tag">${p.cat}</span>
           <h3>${p.title}</h3>
           <p>${p.short}</p>
-          <span class="card__more">อ่านต่อ →</span>
+          <span class="card__more">อ่านต่อ</span>
         </div>
       </a>`;
     // ทำซ้ำ 2 ชุดเพื่อให้อนิเมชันวนต่อเนื่องแบบไร้รอยต่อ
@@ -254,13 +248,13 @@
           <span class="ncard__date">${n.date}</span>
           ${n.image
             ? `<img class="ncard__img" src="${n.image}" alt="${n.title}">`
-            : `<span class="ncard__icon">${n.icon}</span>`}
+            : `<span class="ncard__word">${n.cat}</span>`}
         </div>
         <div class="ncard__body">
           <span class="ncard__cat">${n.cat}</span>
           <h3>${n.title}</h3>
           <p>${n.short}</p>
-          <span class="ncard__more">อ่านต่อ →</span>
+          <span class="ncard__more">อ่านต่อ</span>
         </div>
       </a>`;
     const newsSet = NEWS.map(newsCardHTML).join('');
@@ -372,7 +366,7 @@
   <script src="js/anim.js?v=pol6"></script>
   <script src="js/fullpage.js?v=jfu1"></script>
   <script src="js/scrollfx.js?v=1"></script>
-  <script src="js/intro.js?v=1"></script>
+  <script src="js/intro.js?v=2"></script>
 </body>
 </html>
 

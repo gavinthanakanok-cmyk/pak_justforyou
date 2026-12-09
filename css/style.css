@@ -33,14 +33,14 @@
 html { scroll-behavior: smooth; }
 
 body {
-  font-family: 'Sarabun', system-ui, sans-serif;
+  font-family: 'Noto Sans Thai', system-ui, sans-serif;
   color: var(--ink);
   background: var(--bg);
   line-height: 1.7;
 }
 
 h1, h2, h3, h4, .brand__name {
-  font-family: 'Kanit', system-ui, sans-serif;
+  font-family: 'Noto Sans Thai', system-ui, sans-serif;
   line-height: 1.2;
   color: var(--ink);
   font-weight: 600;
@@ -51,13 +51,13 @@ img { max-width: 100%; display: block; }
 
 .container { width: 100%; max-width: var(--maxw); margin-inline: auto; padding-inline: 22px; }
 
-.pixel { font-family: 'Kanit', sans-serif; font-weight: 600; letter-spacing: .5px; }
+.pixel { font-family: 'Noto Sans Thai', sans-serif; font-weight: 600; letter-spacing: .5px; }
 
 /* ---------- ปุ่ม ---------- */
 .btn {
   display: inline-flex; align-items: center; gap: .5rem;
   padding: .8rem 1.6rem; border-radius: 999px;
-  font-family: 'Kanit', sans-serif; font-weight: 600; font-size: 1rem;
+  font-family: 'Noto Sans Thai', sans-serif; font-weight: 600; font-size: 1rem;
   cursor: pointer; border: 2px solid transparent;
   transition: transform .14s ease, background .14s ease, color .14s ease, box-shadow .14s ease;
 }
@@ -80,7 +80,7 @@ img { max-width: 100%; display: block; }
   width: 44px; height: 44px; border-radius: 10px;
   background: var(--primary); color: var(--on-primary);
   display: grid; place-items: center;
-  font-family: 'Dancing Script', 'Kanit', cursive; font-weight: 700; font-size: 1.75rem;
+  font-family: 'Dancing Script', cursive; font-weight: 700; font-size: 1.75rem;
 }
 .brand__name { font-size: 1.25rem; font-weight: 700; }
 .brand__tag { font-size: .72rem; color: var(--accent); font-weight: 600; }
@@ -88,7 +88,7 @@ img { max-width: 100%; display: block; }
 .nav__links { display: flex; align-items: center; gap: .3rem; list-style: none; }
 .nav__links a {
   padding: .55rem .95rem; border-radius: 999px;
-  font-family: 'Kanit', sans-serif; font-weight: 500; color: var(--ink);
+  font-family: 'Noto Sans Thai', sans-serif; font-weight: 500; color: var(--ink);
   transition: color .15s, background .15s;
 }
 .nav__links a:hover { color: var(--accent); }
@@ -120,7 +120,7 @@ img { max-width: 100%; display: block; }
 .hero__eyebrow {
   display: inline-block; margin-bottom: 1.1rem;
   background: var(--primary); color: var(--on-primary);
-  font-family: 'Kanit'; font-weight: 600; font-size: .82rem; letter-spacing: .5px;
+  font-family: 'Noto Sans Thai'; font-weight: 600; font-size: .82rem; letter-spacing: .5px;
   padding: .42rem 1rem; border-radius: 999px;
 }
 .hero h1 { font-size: clamp(2.3rem, 5.5vw, 3.6rem); font-weight: 700; }
@@ -129,7 +129,7 @@ img { max-width: 100%; display: block; }
 .hero__lead { font-size: 1.15rem; color: var(--ink-soft); margin: 1.1rem 0 2rem; max-width: 48ch; }
 /* ความหมายชื่อพรรค (ใต้หัวข้อหน้าแรก) */
 .hero__meaning {
-  margin: 1rem 0 0; font-family: 'Kanit'; font-size: 1.05rem; color: #FFD3DA;
+  margin: 1rem 0 0; font-family: 'Noto Sans Thai'; font-size: 1.05rem; color: #FFD3DA;
   animation: fadeUp .7s .22s both;
 }
 .hero__meaning b { color: #fff; font-weight: 600; }
@@ -141,7 +141,7 @@ img { max-width: 100%; display: block; }
 .section--tint { background: var(--mist); }
 .section__head { max-width: 780px; margin: 0 0 52px; text-align: left; }
 .section__head .kicker {
-  color: var(--accent); font-family: 'Kanit'; font-weight: 700;
+  color: var(--accent); font-family: 'Noto Sans Thai'; font-weight: 700;
   letter-spacing: 1.5px; text-transform: uppercase; font-size: .82rem;
   display: inline-flex; align-items: center; gap: .55rem;
 }
@@ -161,14 +161,14 @@ img { max-width: 100%; display: block; }
 .feature h3 { font-size: 1.25rem; margin-bottom: .4rem; }
 .feature p { color: var(--ink-soft); }
 .num {
-  font-family: 'Kanit'; font-weight: 700; font-size: 2.2rem;
+  font-family: 'Noto Sans Thai'; font-weight: 700; font-size: 2.2rem;
   color: var(--accent); line-height: 1; display: block; margin-bottom: .6rem;
 }
 
 /* ---------- แถบสถิติ (แถบเหลือง) ---------- */
 .stats { background: var(--primary); }
 .stats .container { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; text-align: center; }
-.stat__num { font-family: 'Kanit'; font-weight: 700; font-size: 2.8rem; color: var(--ink); line-height: 1; }
+.stat__num { font-family: 'Noto Sans Thai'; font-weight: 700; font-size: 2.8rem; color: var(--ink); line-height: 1; }
 .stat__label { color: #6b5600; font-size: .98rem; margin-top: .5rem; }
 
 /* ---------- สมาชิก (การ์ดแนวตั้ง) ---------- */
@@ -184,7 +184,7 @@ img { max-width: 100%; display: block; }
   position: relative; width: 100%; aspect-ratio: 3 / 4;
   background: var(--mist); overflow: hidden;
   display: grid; place-items: center;
-  font-family: 'Kanit'; font-weight: 700; font-size: 3rem; color: var(--accent);
+  font-family: 'Noto Sans Thai'; font-weight: 700; font-size: 3rem; color: var(--accent);
 }
 .person__photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s ease; }
 .person__photo--btn { appearance: none; border: 0; padding: 0; cursor: pointer; }
@@ -193,22 +193,22 @@ img { max-width: 100%; display: block; }
   position: absolute; top: 12px; left: 12px; z-index: 2;
   padding: .28rem .7rem; border-radius: 7px;
   background: var(--primary); color: var(--on-primary);
-  font-family: 'Kanit'; font-weight: 700; font-size: .82rem;
+  font-family: 'Noto Sans Thai'; font-weight: 700; font-size: .82rem;
   transform: rotate(-4deg); box-shadow: 0 4px 12px rgba(200,16,46,.35);
 }
 .person__ready {
   position: absolute; bottom: 10px; right: 10px; z-index: 2;
   background: rgba(23,23,23,.7); color: #fff;
-  font-family: 'Kanit'; font-weight: 600; font-size: .72rem;
+  font-family: 'Noto Sans Thai'; font-weight: 600; font-size: .72rem;
   padding: 3px 8px; border-radius: 6px; opacity: 0; transition: opacity .18s;
 }
 .person__photo--btn:hover .person__ready { opacity: 1; }
 .person__body { padding: 18px 18px 22px; display: flex; flex-direction: column; flex: 1; }
-.person__name { font-family: 'Kanit'; font-weight: 600; font-size: 1.12rem; }
+.person__name { font-family: 'Noto Sans Thai'; font-weight: 600; font-size: 1.12rem; }
 .person__role {
   align-self: flex-start; margin: .45rem 0 .7rem;
   background: var(--primary-soft); color: var(--accent);
-  font-family: 'Kanit'; font-weight: 600; font-size: .78rem;
+  font-family: 'Noto Sans Thai'; font-weight: 600; font-size: .78rem;
   padding: .2rem .7rem; border-radius: 999px;
 }
 .person__bio { color: var(--ink-soft); font-size: .92rem; }
@@ -242,17 +242,17 @@ img { max-width: 100%; display: block; }
 .pf__photo {
   width: 150px; height: 150px; margin: 0 auto 18px; border-radius: 16px;
   background: var(--mist); overflow: hidden; display: grid; place-items: center;
-  font-family: 'Kanit'; font-weight: 700; font-size: 3.2rem; color: var(--acc);
+  font-family: 'Noto Sans Thai'; font-weight: 700; font-size: 3.2rem; color: var(--acc);
   border: 3px solid var(--acc);
 }
 .pf__photo img { width: 100%; height: 100%; object-fit: cover; }
-.pf__class { font-family: 'Kanit'; font-weight: 700; font-size: .82rem; letter-spacing: 1px; color: var(--acc); }
+.pf__class { font-family: 'Noto Sans Thai'; font-weight: 700; font-size: .82rem; letter-spacing: 1px; color: var(--acc); }
 .pf__name { font-size: 1.5rem; margin: .35rem 0 .2rem; }
-.pf__role { color: var(--accent); font-family: 'Kanit'; font-weight: 600; }
+.pf__role { color: var(--accent); font-family: 'Noto Sans Thai'; font-weight: 600; }
 .pf__quote { color: var(--ink); font-style: italic; margin: 14px auto 22px; max-width: 40ch;
   border-left: 3px solid var(--acc); display: inline-block; padding-left: 12px; text-align: left; }
 .pf__body { text-align: left; max-width: 540px; margin-inline: auto; }
-.pf__body h4 { font-family: 'Kanit'; font-weight: 700; font-size: .95rem; color: var(--accent); margin-bottom: 10px; }
+.pf__body h4 { font-family: 'Noto Sans Thai'; font-weight: 700; font-size: .95rem; color: var(--accent); margin-bottom: 10px; }
 .pf__bio { color: var(--ink); font-size: 1rem; white-space: pre-line; }
 .pf__placeholder { color: var(--ink-soft); font-style: italic; }
 .pf .tag { color: var(--acc); border-color: var(--acc); }
@@ -269,18 +269,18 @@ img { max-width: 100%; display: block; }
 }
 .policy:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: var(--primary); }
 .policy__no { width: 76px; text-align: center; }
-.policy__lv { display: block; font-family: 'Kanit'; font-weight: 600; font-size: .72rem; color: var(--accent); margin-bottom: .35rem; }
+.policy__lv { display: block; font-family: 'Noto Sans Thai'; font-weight: 600; font-size: .72rem; color: var(--accent); margin-bottom: .35rem; }
 .policy__badge {
   width: 58px; height: 58px; margin-inline: auto; border-radius: 14px;
   background: var(--primary-soft); color: var(--accent);
-  font-family: 'Kanit'; font-weight: 700; font-size: 1.5rem;
+  font-family: 'Noto Sans Thai'; font-weight: 700; font-size: 1.5rem;
   display: grid; place-items: center;
 }
 .policy h3 { font-size: 1.22rem; margin-bottom: .3rem; }
 .policy p { color: var(--ink-soft); }
 .policy__tags { margin-top: .7rem; display: flex; gap: .5rem; flex-wrap: wrap; }
 .tag {
-  font-family: 'Kanit'; font-weight: 600; font-size: .78rem; color: var(--ink-soft);
+  font-family: 'Noto Sans Thai'; font-weight: 600; font-size: .78rem; color: var(--ink-soft);
   background: var(--mist); border: 1px solid var(--line);
   padding: .22rem .7rem; border-radius: 999px;
 }
@@ -308,22 +308,22 @@ img { max-width: 100%; display: block; }
   color: var(--on-primary);
 }
 .pcard__icon { font-size: 2.6rem; line-height: 1; }
-.pcard__cat { font-family: 'Kanit'; font-weight: 700; font-size: .95rem; letter-spacing: .3px; }
+.pcard__cat { font-family: 'Noto Sans Thai'; font-weight: 700; font-size: .95rem; letter-spacing: .3px; }
 .pcard__body { padding: 22px 26px 26px; display: flex; flex-direction: column; flex: 1; }
 .pcard__num {
-  align-self: flex-start; font-family: 'Kanit'; font-weight: 700; font-size: .74rem;
+  align-self: flex-start; font-family: 'Noto Sans Thai'; font-weight: 700; font-size: .74rem;
   color: var(--accent); background: var(--primary-soft);
   padding: .18rem .7rem; border-radius: 999px; margin-bottom: .7rem;
 }
 .pcard h3 { font-size: 1.32rem; margin-bottom: .5rem; line-height: 1.3; }
 .pcard p { color: var(--ink-soft); font-size: 1rem; flex: 1; }
 .pcard .policy__tags { margin: .9rem 0 0; }
-.pcard__more { margin-top: 1.1rem; font-family: 'Kanit'; font-weight: 700; color: var(--accent); }
+.pcard__more { margin-top: 1.1rem; font-family: 'Noto Sans Thai'; font-weight: 700; color: var(--accent); }
 
 /* แถบเลื่อนหน้า */
 .pager { display: flex; align-items: center; justify-content: center; gap: 20px; flex-wrap: wrap; }
 .pager__btn {
-  font-family: 'Kanit'; font-weight: 600; font-size: 1rem; cursor: pointer;
+  font-family: 'Noto Sans Thai'; font-weight: 600; font-size: 1rem; cursor: pointer;
   padding: .7rem 1.4rem; border-radius: 999px;
   background: var(--primary); color: var(--on-primary); border: 2px solid var(--primary);
   transition: transform .14s ease, background .14s ease, opacity .14s ease;
@@ -345,10 +345,10 @@ img { max-width: 100%; display: block; }
 .quest__badge {
   width: 84px; height: 84px; flex: none; border-radius: 18px;
   background: var(--primary-soft); color: var(--accent);
-  font-family: 'Kanit'; font-weight: 700; font-size: 1.7rem;
+  font-family: 'Noto Sans Thai'; font-weight: 700; font-size: 1.7rem;
   display: grid; place-items: center;
 }
-.quest__lv { font-family: 'Kanit'; font-weight: 600; font-size: .8rem; color: var(--accent); }
+.quest__lv { font-family: 'Noto Sans Thai'; font-weight: 600; font-size: .8rem; color: var(--accent); }
 .quest__title { font-size: clamp(1.5rem, 4vw, 2.2rem); margin-top: .4rem; }
 .quest__intro {
   color: var(--ink); font-size: 1.08rem;
@@ -359,16 +359,16 @@ img { max-width: 100%; display: block; }
   background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 26px 28px; margin-bottom: 20px;
 }
-.quest__panel h3 { font-family: 'Kanit'; font-weight: 700; font-size: 1.05rem; color: var(--ink); margin-bottom: 16px; }
+.quest__panel h3 { font-family: 'Noto Sans Thai'; font-weight: 700; font-size: 1.05rem; color: var(--ink); margin-bottom: 16px; }
 .quest__list { list-style: none; display: grid; gap: 12px; }
 .quest__list li { display: grid; grid-template-columns: 24px 1fr; gap: 12px; align-items: start; color: var(--ink); }
 .quest__list li::before { content: '✓'; color: var(--accent); font-weight: 700; }
 .quest__list--steps li::before { content: none; }
 .quest__list--steps li b {
   display: grid; place-items: center; width: 24px; height: 24px; border-radius: 7px;
-  background: var(--primary); color: var(--on-primary); font-family: 'Kanit'; font-weight: 700; font-size: .85rem;
+  background: var(--primary); color: var(--on-primary); font-family: 'Noto Sans Thai'; font-weight: 700; font-size: .85rem;
 }
-.quest__reward { display: inline-flex; align-items: center; gap: .5rem; color: var(--accent); font-family: 'Kanit'; font-weight: 600; }
+.quest__reward { display: inline-flex; align-items: center; gap: .5rem; color: var(--accent); font-family: 'Noto Sans Thai'; font-weight: 600; }
 .quest__nav { display: flex; justify-content: space-between; gap: 14px; margin-top: 30px; flex-wrap: wrap; }
 
 /* ---------- CTA ---------- */
@@ -385,7 +385,7 @@ img { max-width: 100%; display: block; }
 /* watermark ตัวโตจาง ๆ ประจำ section (เหมือน .cs__ghost / .cs__artwm) */
 .section__wm {
   position: absolute; z-index: 0; right: -1%; top: 9%;
-  font-family: 'Kanit'; font-weight: 800; font-size: clamp(4rem, 12vw, 9.5rem);
+  font-family: 'Noto Sans Thai'; font-weight: 800; font-size: clamp(4rem, 12vw, 9.5rem);
   color: var(--ink); opacity: .05; white-space: nowrap; letter-spacing: 2px;
   pointer-events: none; user-select: none;
 }
@@ -407,14 +407,14 @@ img { max-width: 100%; display: block; }
 }
 .cta__wm {
   position: absolute; z-index: 0; left: 50%; top: 50%; transform: translate(-50%,-50%);
-  font-family: 'Kanit'; font-weight: 800; font-size: clamp(4rem, 13vw, 9rem);
+  font-family: 'Noto Sans Thai'; font-weight: 800; font-size: clamp(4rem, 13vw, 9rem);
   color: var(--ink); opacity: .05; white-space: nowrap; letter-spacing: 2px; pointer-events: none;
 }
 .cta__stamp {
   position: absolute; z-index: 2; top: 44px; right: 44px;
   display: grid; place-items: center; text-align: center;
   width: 76px; height: 76px; border-radius: 50%;
-  background: var(--ink); color: #fff; font-family: 'Kanit'; font-weight: 700; line-height: 1;
+  background: var(--ink); color: #fff; font-family: 'Noto Sans Thai'; font-weight: 700; line-height: 1;
   border: 2px dashed rgba(255,255,255,.5); transform: rotate(-8deg);
   box-shadow: 0 8px 20px rgba(23,23,23,.28);
 }
@@ -429,7 +429,7 @@ img { max-width: 100%; display: block; }
 /* ---------- Footer ---------- */
 .footer { background: var(--dark); color: #b8b8b8; padding: 52px 0 28px; }
 .footer__grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 34px; margin-bottom: 30px; }
-.footer h4 { color: #fff; font-family: 'Kanit'; font-weight: 600; font-size: 1rem; margin-bottom: 1rem; }
+.footer h4 { color: #fff; font-family: 'Noto Sans Thai'; font-weight: 600; font-size: 1rem; margin-bottom: 1rem; }
 .footer a { color: #b8b8b8; display: block; padding: .22rem 0; }
 .footer a:hover { color: var(--primary); }
 .footer__brand { display: flex; align-items: center; gap: .6rem; margin-bottom: .8rem; }
@@ -451,7 +451,7 @@ img { max-width: 100%; display: block; }
 }
 .pagehead h1 { font-size: clamp(2.1rem, 5vw, 3rem); font-weight: 700; }
 .pagehead p { color: var(--ink-soft); margin-top: .5rem; }
-.pagehead .crumbs { color: var(--accent); font-family: 'Kanit'; font-weight: 600; font-size: .85rem; margin-bottom: .7rem; }
+.pagehead .crumbs { color: var(--accent); font-family: 'Noto Sans Thai'; font-weight: 600; font-size: .85rem; margin-bottom: .7rem; }
 
 /* ==========================================================================
    ลูกเล่นแบบทำมือ
@@ -468,7 +468,7 @@ img { max-width: 100%; display: block; }
   display: inline-grid; grid-auto-flow: column; align-items: center; gap: .5rem;
   background: var(--primary); color: var(--on-primary); padding: .5rem .9rem .5rem .7rem;
   border-radius: 10px; transform: rotate(-2.5deg);
-  font-family: 'Kanit'; font-weight: 700; box-shadow: 0 8px 20px rgba(200,16,46,.35);
+  font-family: 'Noto Sans Thai'; font-weight: 700; box-shadow: 0 8px 20px rgba(200,16,46,.35);
 }
 .ballot b { font-size: 2.6rem; line-height: 1; }
 .ballot span { font-size: .9rem; text-align: left; line-height: 1.15; font-weight: 500; }
@@ -480,7 +480,7 @@ img { max-width: 100%; display: block; }
    ========================================================================== */
 /* หัวข้อส่วน + ลิงก์ "ดูทั้งหมด" ด้านขวา */
 .section__head--row { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; max-width: none; }
-.link-more { font-family: 'Kanit'; font-weight: 600; color: var(--accent); white-space: nowrap; }
+.link-more { font-family: 'Noto Sans Thai'; font-weight: 600; color: var(--accent); white-space: nowrap; }
 .link-more:hover { color: var(--primary-deep); }
 
 /* การ์ดเนื้อหา (แบบข่าว/เรื่องเด่น) */
@@ -495,17 +495,17 @@ img { max-width: 100%; display: block; }
   aspect-ratio: 16 / 10;
   background: linear-gradient(135deg, var(--primary), var(--primary-deep));
   color: var(--on-primary); display: grid; place-items: center;
-  font-family: 'Kanit'; font-weight: 700; font-size: 3rem;
+  font-family: 'Noto Sans Thai'; font-weight: 700; font-size: 3rem;
 }
 .card__body { padding: 20px 20px 24px; display: flex; flex-direction: column; flex: 1; }
 .card__tag {
   align-self: flex-start; background: var(--primary-soft); color: var(--accent);
-  font-family: 'Kanit'; font-weight: 600; font-size: .74rem;
+  font-family: 'Noto Sans Thai'; font-weight: 600; font-size: .74rem;
   padding: .2rem .7rem; border-radius: 999px; margin-bottom: .7rem;
 }
 .card h3 { font-size: 1.18rem; margin-bottom: .4rem; }
 .card p { color: var(--ink-soft); font-size: .94rem; flex: 1; }
-.card__more { margin-top: 1rem; font-family: 'Kanit'; font-weight: 600; color: var(--accent); }
+.card__more { margin-top: 1rem; font-family: 'Noto Sans Thai'; font-weight: 600; color: var(--accent); }
 
 /* แถวการ์ดเลื่อนอัตโนมัติ (หน้าแรก) — กว้างเกือบเต็มจอ */
 .marquee {
@@ -544,23 +544,23 @@ img { max-width: 100%; display: block; }
 .ncard__icon { font-size: 4.4rem; line-height: 1; filter: drop-shadow(0 4px 10px rgba(23,23,23,.2)); }
 .ncard__date {
   position: absolute; z-index: 2; top: 14px; left: 14px;
-  background: #fff; color: var(--ink); font-family: 'Kanit'; font-weight: 700; font-size: .84rem;
+  background: #fff; color: var(--ink); font-family: 'Noto Sans Thai'; font-weight: 700; font-size: .84rem;
   padding: .3rem .85rem; border-radius: 999px; box-shadow: var(--shadow-sm);
 }
 .ncard__body { padding: 24px 26px 28px; display: flex; flex-direction: column; flex: 1; }
 .ncard__cat {
-  align-self: flex-start; color: var(--accent); font-family: 'Kanit'; font-weight: 700;
+  align-self: flex-start; color: var(--accent); font-family: 'Noto Sans Thai'; font-weight: 700;
   font-size: .78rem; letter-spacing: .6px; text-transform: uppercase; margin-bottom: .6rem;
 }
 .ncard h3 { font-size: 1.34rem; line-height: 1.4; margin-bottom: .55rem; }
 .ncard p { color: var(--ink-soft); font-size: 1rem; flex: 1; }
-.ncard__more { margin-top: 1.1rem; font-family: 'Kanit'; font-weight: 700; color: var(--accent); }
+.ncard__more { margin-top: 1.1rem; font-family: 'Noto Sans Thai'; font-weight: 700; color: var(--accent); }
 
 /* ---------- หน้าข่าว: กริดรวมข่าว + รายละเอียด ---------- */
 .news-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 26px; }
 .ncat {
   display: inline-block; margin-bottom: .6rem;
-  background: var(--primary); color: var(--on-primary); font-family: 'Kanit'; font-weight: 700;
+  background: var(--primary); color: var(--on-primary); font-family: 'Noto Sans Thai'; font-weight: 700;
   font-size: .8rem; letter-spacing: .4px; padding: .28rem .9rem; border-radius: 999px;
 }
 .ncat:empty { display: none; }
@@ -573,17 +573,17 @@ img { max-width: 100%; display: block; }
 }
 .article__cover .ncard__icon { font-size: 5.5rem; }
 .article__lead {
-  font-family: 'Kanit'; font-weight: 600; font-size: 1.28rem; color: var(--ink);
+  font-family: 'Noto Sans Thai'; font-weight: 600; font-size: 1.28rem; color: var(--ink);
   line-height: 1.6; margin-bottom: 22px;
 }
 .article__text p { margin-bottom: 18px; color: var(--ink-soft); font-size: 1.06rem; line-height: 1.95; }
 .article__back { margin-top: 26px; }
 .article__related { max-width: var(--maxw); margin: 64px auto 0; }
-.article__related h3 { font-family: 'Kanit'; font-weight: 700; font-size: 1.45rem; text-align: center; margin-bottom: 26px; }
+.article__related h3 { font-family: 'Noto Sans Thai'; font-weight: 700; font-size: 1.45rem; text-align: center; margin-bottom: 26px; }
 
 /* ทีมงาน (พรีวิวหน้าแรก) */
 .workforce { text-align: center; }
-.workforce .tagline { font-family: 'Kanit'; font-weight: 700; font-size: clamp(1.7rem, 4vw, 2.5rem); max-width: 22ch; margin: 0 auto 10px; }
+.workforce .tagline { font-family: 'Noto Sans Thai'; font-weight: 700; font-size: clamp(1.7rem, 4vw, 2.5rem); max-width: 22ch; margin: 0 auto 10px; }
 .workforce .sub { color: var(--ink-soft); margin-bottom: 8px; }
 .team { display: grid; grid-template-columns: repeat(auto-fill, minmax(178px, 1fr)); gap: 22px; margin: 40px 0 36px; }
 .team-card { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; text-align: left; transition: transform .18s ease, box-shadow .18s ease; }
@@ -591,8 +591,8 @@ img { max-width: 100%; display: block; }
 .team-card__photo { aspect-ratio: 1 / 1; background: var(--mist); }
 .team-card__photo img { width: 100%; height: 100%; object-fit: cover; }
 .team-card__body { padding: 14px 16px 18px; }
-.team-card__name { font-family: 'Kanit'; font-weight: 600; font-size: 1rem; }
-.team-card__role { color: var(--accent); font-family: 'Kanit'; font-weight: 600; font-size: .8rem; }
+.team-card__name { font-family: 'Noto Sans Thai'; font-weight: 600; font-size: 1rem; }
+.team-card__role { color: var(--accent); font-family: 'Noto Sans Thai'; font-weight: 600; font-size: .8rem; }
 
 /* ฟุตเตอร์คอลัมน์ปุ่ม (แบบ PP) */
 .footer__btns { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
@@ -659,7 +659,7 @@ img { max-width: 100%; display: block; }
 .cs__ghost {
   position: absolute; z-index: 0; left: 6%; top: clamp(100px, calc(11vh + 12px), 140px);
   writing-mode: vertical-rl; text-orientation: mixed;
-  font-family: 'Kanit'; font-weight: 800; letter-spacing: 1px;
+  font-family: 'Noto Sans Thai'; font-weight: 800; letter-spacing: 1px;
   font-size: clamp(3.5rem, 9vw, 7.5rem); line-height: 1;
   color: rgba(165,14,38,.07); pointer-events: none; user-select: none; white-space: nowrap;
 }
@@ -667,12 +667,12 @@ img { max-width: 100%; display: block; }
 /* ป้ายผู้สมัคร (แนวหาเสียง) */
 .cs__eyebrow {
   display: inline-flex; align-items: center; gap: 6px; margin-bottom: 14px;
-  font-family: 'Kanit'; font-weight: 700; font-size: .78rem; letter-spacing: .4px;
+  font-family: 'Noto Sans Thai'; font-weight: 700; font-size: .78rem; letter-spacing: .4px;
   color: var(--on-primary); background: var(--primary);
   padding: .32rem .85rem; border-radius: 999px; box-shadow: var(--shadow-sm);
 }
 .cs__namewrap { display: flex; align-items: flex-end; gap: 12px; flex-wrap: wrap; max-width: 100%; }
-.cs__name { font-family: 'Kanit'; font-weight: 700; font-size: clamp(1.7rem, 3.4vw, 2.8rem); color: var(--ink); line-height: 1.06; letter-spacing: -.5px; max-width: 100%; overflow-wrap: anywhere; }
+.cs__name { font-family: 'Noto Sans Thai'; font-weight: 700; font-size: clamp(1.7rem, 3.4vw, 2.8rem); color: var(--ink); line-height: 1.06; letter-spacing: -.5px; max-width: 100%; overflow-wrap: anywhere; }
 .cs__sign { width: 84px; height: 18px; color: var(--acc); margin-bottom: 10px; }
 .cs__about { color: var(--ink-soft); margin-top: 16px; max-width: min(40ch, 100%); line-height: 1.7; min-height: 4.6em; }
 
@@ -680,7 +680,7 @@ img { max-width: 100%; display: block; }
 .cs__pick { position: relative; z-index: 1; }
 .cs__tabs { display: flex; gap: 10px; }
 .cs__tab {
-  font-family: 'Kanit'; font-weight: 600; font-size: .92rem; cursor: pointer;
+  font-family: 'Noto Sans Thai'; font-weight: 600; font-size: .92rem; cursor: pointer;
   padding: .5rem 1.3rem; border-radius: 999px; border: none;
   background: rgba(23,23,23,.07); color: var(--ink-soft); transition: .15s ease;
 }
@@ -707,17 +707,17 @@ img { max-width: 100%; display: block; }
   filter: grayscale(.4) brightness(.97); transition: transform .18s ease, filter .18s ease, box-shadow .18s ease;
 }
 .cs__thumb img { width: 100%; height: 100%; object-fit: cover; object-position: center 18%; }
-.cs__thumb .ph { display: grid; place-items: center; height: 100%; color: var(--ink-soft); font-family: 'Kanit'; font-weight: 700; font-size: 1.3rem; }
+.cs__thumb .ph { display: grid; place-items: center; height: 100%; color: var(--ink-soft); font-family: 'Noto Sans Thai'; font-weight: 700; font-size: 1.3rem; }
 .cs__thumb:hover { transform: translateY(-3px); filter: none; }
 .cs__thumb.is-active {
   filter: none; transform: translateY(-12px) scale(1.42);
   box-shadow: 0 0 0 3px var(--acc), 0 10px 20px -6px rgba(23,23,23,.4);
 }
-.cs__caption { margin-top: 6px; text-align: center; font-family: 'Kanit'; font-weight: 600; color: var(--accent); min-height: 1.4em; }
+.cs__caption { margin-top: 6px; text-align: center; font-family: 'Noto Sans Thai'; font-weight: 600; color: var(--accent); min-height: 1.4em; }
 
 /* ---------- บล็อกกลุ่มด้านล่างสุด (บนแถบน้ำตาลเข้ม) ---------- */
 .cs__group { position: relative; z-index: 1; }
-.cs__gname { font-family: 'Kanit'; font-weight: 800; font-size: clamp(1.6rem, 2.8vw, 2.3rem); color: #fff; opacity: .95; }
+.cs__gname { font-family: 'Noto Sans Thai'; font-weight: 800; font-size: clamp(1.6rem, 2.8vw, 2.3rem); color: #fff; opacity: .95; }
 .cs__gdesc { color: rgba(255,255,255,.6); margin-top: 6px; max-width: 42ch; font-size: .94rem; line-height: 1.6; }
 
 /* ---------- คอลัมน์ขวา: ฉากรูป (มุมโค้งใหญ่ด้านซ้าย) ---------- */
@@ -745,7 +745,7 @@ img { max-width: 100%; display: block; }
 .cs__artwm {
   position: absolute; z-index: 0; left: 7%; top: clamp(100px, calc(11vh + 12px), 140px);
   writing-mode: vertical-rl;
-  font-family: 'Kanit'; font-weight: 800; font-size: clamp(3.5rem, 9vw, 7.5rem);
+  font-family: 'Noto Sans Thai'; font-weight: 800; font-size: clamp(3.5rem, 9vw, 7.5rem);
   line-height: 1; color: var(--ink); opacity: .05; white-space: nowrap; pointer-events: none;
 }
 /* เงารูปวงรีใต้เท้า */
@@ -772,9 +772,9 @@ img { max-width: 100%; display: block; }
   background: linear-gradient(180deg, var(--acc), var(--primary-deep));
   opacity: .34; filter: blur(1.5px);
 }
-.cs__artimg .ph { display: grid; place-items: center; height: 100%; font-family: 'Kanit'; font-weight: 700; font-size: 6rem; color: var(--acc); }
+.cs__artimg .ph { display: grid; place-items: center; height: 100%; font-family: 'Noto Sans Thai'; font-weight: 700; font-size: 6rem; color: var(--acc); }
 /* CTA มุมขวาบน (แทน "Hello, please Login") */
-.cs__hello { position: absolute; z-index: 3; top: 104px; right: 48px; font-family: 'Kanit'; font-weight: 600; color: var(--ink-soft); font-size: .96rem; }
+.cs__hello { position: absolute; z-index: 3; top: 104px; right: 48px; font-family: 'Noto Sans Thai'; font-weight: 600; color: var(--ink-soft); font-size: .96rem; }
 .cs__hello b { color: var(--primary-deep); font-weight: 800; }
 /* สติกเกอร์หาเสียง "กา เบอร์ 1" มุมซ้ายบนของฉาก (เอียงเหมือนสติกเกอร์แปะโปสเตอร์) */
 .cs__sticker {
@@ -782,7 +782,7 @@ img { max-width: 100%; display: block; }
   display: grid; place-items: center; text-align: center;
   width: 96px; height: 96px; border-radius: 50%;
   background: var(--primary); color: var(--on-primary);
-  font-family: 'Kanit'; font-weight: 700; line-height: 1;
+  font-family: 'Noto Sans Thai'; font-weight: 700; line-height: 1;
   border: 2px dashed rgba(255,255,255,.6); box-shadow: 0 8px 20px rgba(23,23,23,.25);
   transform: rotate(-10deg);
 }
@@ -798,7 +798,7 @@ img { max-width: 100%; display: block; }
 }
 .cs__clip:hover { transform: translateY(-3px); }
 .cs__play { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: var(--primary); color: var(--on-primary); font-size: .82rem; padding-left: 3px; }
-.cs__cliptx { font-family: 'Kanit'; font-weight: 500; font-size: .8rem; line-height: 1.3; }
+.cs__cliptx { font-family: 'Noto Sans Thai'; font-weight: 500; font-size: .8rem; line-height: 1.3; }
 .cs__cliptx b { font-weight: 700; }
 /* หมายเหตุมุมขวาล่าง */
 .cs__note { position: absolute; z-index: 3; right: 48px; bottom: 30px; font-size: .74rem; color: var(--accent); opacity: .85; }
@@ -853,6 +853,151 @@ body.fp-on .fp-nav {
 .fp-dot.is-active {
   background: var(--primary); border-color: var(--primary);
   transform: scale(1.45); box-shadow: 0 0 0 4px rgba(200,16,46,.22);
+}
+
+/* ==========================================================================
+   MODERN LAYER — ตัวอักษรแบบโปสเตอร์ (Noto Sans Thai บีบแคบ หนา) · พื้นเรียบ ไม่ไล่สี
+   การ์ดเส้นบาง ไม่มีเงา · จุดเด่นเดียว = แถบแดงปิดท้ายตัวหนังสือใหญ่
+   (บล็อกนี้มาก่อน Responsive เพื่อให้กฎมือถือด้านล่างยังทำงาน)
+   ========================================================================== */
+:root {
+  --wine:       #3B0A14;   /* แดงไวน์ ใช้ทำพื้นเข้ม (ฟุตเตอร์ ภาพข่าว) */
+  --wine-deep:  #2A0A11;
+  --blush:      #FFF1F1;   /* ชมพูจาง ใช้สลับพื้น section */
+  --line:       #EEDFE0;
+  --ink:        #1F0B10;
+  --ink-soft:   #5E4A4E;
+  --radius:     20px;
+  --heart-shape: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 90'%3E%3Cpath d='M50 88C20 66 0 48 0 26 0 11 11 0 26 0c11 0 19 6 24 15C55 6 63 0 74 0c15 0 26 11 26 26 0 22-20 40-50 62z'/%3E%3C/svg%3E");
+}
+body { font-stretch: 100%; line-height: 1.75; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4 { font-weight: 700; }
+/* หัวข้อใหญ่ = ตัวบีบหนา (บุคลิกหลักของเว็บ) */
+.poster-h1, .section__head h2, .pagehead h1, .cta h2, .quest__title, .intro__foru {
+  font-stretch: 75%; font-weight: 800; letter-spacing: -.01em; line-height: 1.12;
+}
+:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
+
+/* ---- แถบเมนู ---- */
+.nav { background: rgba(255,255,255,.84); backdrop-filter: saturate(1.4) blur(14px); border-bottom: 0; box-shadow: 0 1px 0 var(--line); }
+.brand__name { font-stretch: 87.5%; font-weight: 800; font-size: 1.2rem; }
+.brand__tag { font-weight: 500; color: var(--ink-soft); }
+.nav__links a { font-weight: 500; }
+.nav__links a.active:not(.btn) { color: var(--primary); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 8px; }
+
+/* ---- ปุ่ม ---- */
+.btn { font-weight: 700; padding: .85rem 1.5rem; }
+.btn:hover { transform: none; }
+.btn--primary { box-shadow: none; }
+.btn--ghost { color: var(--ink); border: 1.5px solid var(--line); }
+.btn--ghost:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+.hero--cover .btn--ghost { color: #fff; border-color: rgba(255,255,255,.55); }
+.hero--cover .btn--ghost:hover { background: #fff; color: var(--ink); border-color: #fff; }
+
+/* ---- หน้าแรก: ปก ---- */
+.hero--cover::after { background: linear-gradient(90deg, rgba(42,10,17,.9) 0%, rgba(42,10,17,.62) 48%, rgba(42,10,17,.12) 100%); }
+.hero__inner { max-width: 780px; }
+.hero .poster-h1 { font-size: clamp(3.4rem, 9.5vw, 7.4rem); font-weight: 800; }
+.ballot { transform: none; box-shadow: none; border-radius: 999px; padding: .35rem 1.1rem .35rem .4rem; gap: .6rem; }
+.ballot b { display: grid; place-items: center; width: 2.3rem; height: 2.3rem; border-radius: 50%; background: #fff; color: var(--primary); font-size: 1.45rem; }
+.ballot span { font-size: .82rem; font-weight: 600; }
+.hero__meaning { color: rgba(255,255,255,.72); font-weight: 500; }
+.hero__lead { color: rgba(255,255,255,.9); max-width: 44ch; }
+
+/* ---- section ทั่วไป: พื้นเรียบสลับขาว/ชมพูจาง ---- */
+.section { padding: 96px 0; }
+.section--warm { background: #fff; }
+.pol-sec { background: var(--blush); }
+.section__head { margin-bottom: 40px; }
+.section__head h2 { font-size: clamp(2.4rem, 5.4vw, 4rem); margin: 0; }
+.link-more { color: var(--ink); font-weight: 700; padding-bottom: 2px; border-bottom: 2px solid var(--primary); }
+.link-more:hover { color: var(--primary); }
+
+/* ---- การ์ด: เส้นบาง ไม่มีเงา ชี้แล้วขอบเป็นแดง ---- */
+.card, .ncard, .pcard, .person, .quest__panel { border: 1px solid var(--line); border-radius: var(--radius); box-shadow: none; }
+.card:hover, .ncard:hover, .pcard:hover, .person:hover { transform: none; box-shadow: none; border-color: var(--primary); }
+.card__more, .ncard__more, .pcard__more {
+  color: var(--ink); font-weight: 700;
+  text-decoration: underline; text-decoration-color: var(--primary); text-decoration-thickness: 2px; text-underline-offset: 6px;
+}
+/* การ์ดนโยบายหน้าแรก: ไอคอนเล็กมุมซ้าย แทนแถบไล่สีใหญ่ */
+.card__thumb { aspect-ratio: auto; background: none; color: inherit; justify-items: start; padding: 24px 24px 0; font-size: 2.1rem; }
+.card__body { padding: 14px 24px 24px; }
+.card__tag { background: none; padding: 0; color: var(--primary); font-weight: 700; font-size: .82rem; }
+.card h3 { font-size: 1.3rem; }
+/* การ์ดนโยบาย (หน้านโยบาย) */
+.pcard { min-height: 0; background: #fff; }
+.pcard__top { background: none; color: var(--ink); padding: 26px 26px 0; }
+.pcard__icon { font-size: 2.1rem; }
+.pcard__cat { color: var(--primary); font-size: .85rem; letter-spacing: 0; }
+.pcard__num { background: var(--blush); color: var(--ink-soft); }
+.pcard h3 { font-size: 1.45rem; }
+
+/* ---- ข่าว: ภาพปกเป็นคำหมวดตัวใหญ่บนพื้นสีธีม (แทนอีโมจิ) ---- */
+.ncard__thumb, .article__cover { background: var(--g, var(--wine)); border: 0; }
+.ncard__word {
+  font-stretch: 62.5%; font-weight: 900; line-height: 1; letter-spacing: -.01em;
+  font-size: clamp(3.4rem, 7vw, 5.4rem); color: #fff;
+}
+.article__cover .ncard__word { font-size: clamp(4rem, 12vw, 8rem); }
+.ncard__date { box-shadow: none; font-weight: 600; }
+.ncard__cat { color: var(--primary); letter-spacing: 0; text-transform: none; font-size: .85rem; }
+
+/* ---- แถบปิดท้าย: จุดเด่นเดียวของเว็บ ---- */
+.cta {
+  text-align: left; color: #fff; background: var(--primary);
+  border: 0; box-shadow: none; border-radius: 32px;
+  padding: clamp(48px, 7vw, 96px) clamp(28px, 6vw, 88px);
+}
+.cta::before {   /* หัวใจจากโลโก้ ตัดขอบขวา */
+  left: auto; right: -5%; top: 50%; width: min(44%, 520px); aspect-ratio: 100 / 90;
+  transform: translateY(-50%) rotate(-10deg);
+  background: var(--primary-deep);
+  -webkit-mask: var(--heart-shape) center / contain no-repeat;
+          mask: var(--heart-shape) center / contain no-repeat;
+}
+.cta h2 { color: #fff; font-size: clamp(2.8rem, 8vw, 6.2rem); max-width: 11ch; }
+.cta p { color: rgba(255,255,255,.86); margin: 1.2rem 0 2.1rem; max-width: 44ch; }
+.cta .btn--ghost { color: #fff; border-color: rgba(255,255,255,.6); }
+.cta .btn--ghost:hover { background: #fff; color: var(--primary); border-color: #fff; }
+.cta .hero__cta .btn:first-child { background: #fff; color: var(--primary); border-color: #fff; }
+.cta .hero__cta .btn:first-child:hover { background: var(--wine); color: #fff; border-color: var(--wine); }
+
+/* ---- ฟุตเตอร์ ---- */
+.footer .btn { display: inline-flex; padding: .7rem 1.3rem; }
+body.fp-on .panel--footer { min-height: 0; }
+.pol-grid { max-width: none; }
+.footer { background: var(--wine-deep); color: rgba(255,255,255,.66); }
+.footer a { color: rgba(255,255,255,.74); }
+.footer a:hover { color: #fff; }
+.footer__bottom { border-top-color: rgba(255,255,255,.12); color: rgba(255,255,255,.45); }
+
+/* ---- หัวหน้าเพจอื่น ๆ: ชิดซ้าย ตัวใหญ่ พื้นเรียบ ---- */
+.pagehead { background: var(--blush); border-bottom: 0; text-align: left; padding: 88px 0 56px; }
+.pagehead h1 { font-size: clamp(2.8rem, 7vw, 5rem); }
+.pagehead p { max-width: 56ch; }
+.pagehead .crumbs { color: var(--ink-soft); font-weight: 500; }
+.pagehead .crumbs a:hover { color: var(--primary); }
+
+/* ---- สมาชิก ---- */
+.person--lead { border-top-width: 1px; }
+.person__photo { background: var(--blush); }
+.person__no { transform: none; box-shadow: none; border-radius: 999px; }
+.person__role { background: none; padding: 0; color: var(--primary); }
+
+/* ---- รายละเอียดนโยบาย ---- */
+.quest__intro { background: var(--blush); border-left: 0; border-radius: var(--radius); }
+.quest__badge { background: var(--blush); }
+
+/* ---- intro: ใช้ตัวบีบเดียวกับหัวข้อ ---- */
+.intro__foru { font-weight: 900; }
+
+@media (max-width: 640px) {
+  .section { padding: 64px 0; }
+  .cta { border-radius: 24px; }
+  .cta::before { width: 72%; right: -28%; opacity: .6; }
+  .hero .poster-h1 { font-size: clamp(3rem, 15vw, 4.4rem); }
+  .pagehead { padding: 64px 0 44px; }
 }
 
 /* ---------- Responsive ---------- */
@@ -930,7 +1075,7 @@ html.intro-on .intro {
 /* 2) kinetic typography */
 .intro__type { position: relative; z-index: 2; text-align: center; color: #fff; line-height: 1; padding: 0 16px; }
 .intro__party {
-  display: block; font-family: 'Kanit'; font-weight: 600; letter-spacing: .12em; font-size: clamp(.9rem, 1.8vw, 1.15rem);
+  display: block; font-family: 'Noto Sans Thai'; font-weight: 600; letter-spacing: .12em; font-size: clamp(.9rem, 1.8vw, 1.15rem);
   color: var(--cream); opacity: 0; transform: translateY(10px); margin-bottom: .6em;
   animation: introUp .5s ease-out .95s forwards;
 }
@@ -945,7 +1090,7 @@ html.intro-on .intro {
 
 .intro__foru {
   display: flex; justify-content: center; align-items: baseline; gap: .08em; margin-top: -.08em;
-  font-family: 'Kanit'; font-weight: 800; font-size: clamp(2.6rem, 9vw, 6.4rem); letter-spacing: .02em;
+  font-family: 'Noto Sans Thai'; font-weight: 800; font-size: clamp(2.6rem, 9vw, 6.4rem); letter-spacing: .02em;
 }
 .intro__foru span {
   display: inline-block; opacity: 0;
@@ -963,7 +1108,7 @@ html.intro-on .intro {
 @keyframes introPop  { to { opacity: 1; transform: scale(1); filter: none; } }
 @keyframes introBeat { 0%,100% { transform: scale(1); } 20% { transform: scale(1.18); } 40% { transform: scale(.96); } 60% { transform: scale(1.08); } }
 
-.intro__tag { display: flex; justify-content: center; gap: .6em; margin-top: .75em; font-family: 'Kanit'; font-weight: 600; font-size: clamp(1.05rem, 2.6vw, 1.6rem); }
+.intro__tag { display: flex; justify-content: center; gap: .6em; margin-top: .75em; font-family: 'Noto Sans Thai'; font-weight: 600; font-size: clamp(1.05rem, 2.6vw, 1.6rem); }
 .intro__tag > span { display: inline-block; overflow: hidden; padding: .1em .15em; }
 .intro__tag > span > b { display: inline-block; font-weight: 600; opacity: 0; transform: translateY(110%); animation: introRise .55s cubic-bezier(.2,.8,.2,1) forwards; }
 .intro__tag > span:nth-child(1) > b { animation-delay: 2.05s; }
@@ -974,7 +1119,7 @@ html.intro-on .intro {
 .intro__skip {
   position: absolute; z-index: 3; right: 20px; bottom: 20px;
   background: rgba(255,255,255,.14); color: #fff; border: 1px solid rgba(255,255,255,.4);
-  font-family: 'Kanit'; font-weight: 600; font-size: .85rem; padding: .45rem 1rem; border-radius: 999px; cursor: pointer;
+  font-family: 'Noto Sans Thai'; font-weight: 600; font-size: .85rem; padding: .45rem 1rem; border-radius: 999px; cursor: pointer;
   opacity: 0; animation: introUp .4s ease-out 1.2s forwards;
 }
 .intro__skip:hover { background: rgba(255,255,255,.26); }

@@ -37,8 +37,8 @@
   const fonts = document.fonts && document.fonts.load
     ? Promise.all([
         document.fonts.load('700 1em "Dancing Script"'),
-        document.fonts.load('800 1em "Kanit"'),
-        document.fonts.load('600 1em "Kanit"', 'คิดเพื่อคุณ'),
+        document.fonts.load('800 1em "Noto Sans Thai"'),
+        document.fonts.load('600 1em "Noto Sans Thai"', 'คิดเพื่อคุณ'),
       ])
     : Promise.resolve();
   Promise.race([fonts, new Promise(r => setTimeout(r, 1500))]).catch(() => {}).then(() => {

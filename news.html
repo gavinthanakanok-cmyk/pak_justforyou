@@ -7,8 +7,8 @@
   <meta name="description" content="ข่าวสารและความเคลื่อนไหวของพรรค Just for u เลือกตั้งประธานนักเรียน" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Kanit:wght@400;500;600;700;800&family=Press+Start+2P&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=jfu1" />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Noto+Sans+Thai:wdth,wght@62.5..100,100..900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=m1" />
 </head>
 <body>
 
@@ -35,7 +35,6 @@
 
   <!-- ===== Page header ===== -->
   <section class="pagehead">
-    <span class="section__wm" aria-hidden="true">ข่าวสาร</span>
     <div class="container">
       <div class="crumbs" id="crumbs">หน้าหลัก / ข่าวสาร</div>
       <span class="ncat" id="phCat"></span>
@@ -83,12 +82,12 @@
   </footer>
 
   <script src="js/main.js"></script>
-  <script src="js/news-data.js?v=4"></script>
+  <script src="js/news-data.js?v=5"></script>
   <script>
     // ---- การ์ดข่าว (ใช้ทั้งกริดรวมข่าว และข่าวที่เกี่ยวข้อง) ----
     const thumbHTML = n => n.image
       ? `<img class="ncard__img" src="${n.image}" alt="${n.title}">`
-      : `<span class="ncard__icon">${n.icon}</span>`;
+      : `<span class="ncard__word">${n.cat}</span>`;
 
     const ncardHTML = n => `
       <a class="ncard" href="news.html?id=${n.id}">
@@ -100,7 +99,7 @@
           <span class="ncard__cat">${n.cat}</span>
           <h3>${n.title}</h3>
           <p>${n.short}</p>
-          <span class="ncard__more">อ่านต่อ →</span>
+          <span class="ncard__more">อ่านต่อ</span>
         </div>
       </a>`;
 
