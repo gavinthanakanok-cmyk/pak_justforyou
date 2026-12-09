@@ -984,6 +984,7 @@ body.fp-on .panel--footer { min-height: 0; }
 .person__photo { background: var(--blush); }
 .person__no { transform: none; box-shadow: none; border-radius: 999px; }
 .person__role { background: none; padding: 0; color: var(--primary); }
+.person__photo--short { aspect-ratio: 16 / 9; font-size: 2.4rem; }   /* สมาชิกที่ยังไม่มีรูป: กรอบเตี้ย หน้าไม่ยาวเกิน */
 
 /* ---- รายละเอียดนโยบาย ---- */
 .quest__intro { background: var(--blush); border-left: 0; border-radius: var(--radius); }
@@ -1030,6 +1031,13 @@ body { -webkit-tap-highlight-color: rgba(200,16,46,.15); }
   .cs__sticker { width: 70px; height: 70px; }
   .cs__sticker b { font-size: 1.9rem; }
   .cs__hello { display: none; }
+}
+@media (max-width: 640px) {   /* สมาชิกพรรค 17 คน: 2 คอลัมน์บนมือถือ หน้าไม่ยาวเกิน */
+  #partyList { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  #partyList .person__body { padding: 12px 14px 16px; }
+  #partyList .person__name { font-size: 1rem; }
+  #partyList .person__bio { display: none; }
+  #partyList .person__photo--short { font-size: 1.9rem; }
 }
 @media (max-width: 360px) {
   .cs__tab { padding: .45rem .75rem; font-size: .84rem; }

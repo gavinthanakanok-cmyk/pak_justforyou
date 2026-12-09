@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Noto+Sans+Thai:wdth,wght@62.5..100,100..900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=m2" />
+  <link rel="stylesheet" href="css/style.css?v=m4" />
   <script>
     /* intro: เล่นเมื่อเปิดเว็บเข้ามาใหม่หรือรีเฟรช · ไม่เล่นเมื่อกดกลับมาหน้าแรกจากหน้าอื่นในเว็บ · บังคับเล่น: ?intro */
     (function () {
@@ -141,7 +141,6 @@
         <div class="cs__pick">
           <div class="cs__tabs" id="csTabs">
             <button class="cs__tab is-active" data-group="lead">คณะบริหาร</button>
-            <button class="cs__tab" data-group="head">หัวหน้าฝ่าย</button>
             <button class="cs__tab" data-group="member">สมาชิกพรรค</button>
           </div>
           <div class="cs__selector">
@@ -223,8 +222,8 @@
 
   <script src="js/main.js"></script>
   <script src="js/policies-data.js?v=2"></script>
-  <script src="js/news-data.js?v=5"></script>
-  <script src="js/members-data.js?v=5"></script>
+  <script src="js/news-data.js?v=6"></script>
+  <script src="js/members-data.js?v=7"></script>
   <script>
     // การ์ดนโยบายเด่น (แสดง 10 นโยบายแรก เลื่อนอัตโนมัติวนไม่รู้จบ)
     const polCardHTML = p => `
@@ -276,14 +275,12 @@
 
     const GROUPS = {
       lead: MEMBERS.filter(m => m.lead),
-      head: MEMBERS.filter(m => !m.lead && !m.member),
       member: MEMBERS.filter(m => m.member),
     };
-    const GLABEL = { lead: 'คณะบริหาร', head: 'หัวหน้าฝ่าย', member: 'สมาชิกพรรค' };
+    const GLABEL = { lead: 'คณะบริหาร', member: 'สมาชิกพรรค' };
     const GDESC = {
-      lead: 'ทีมนำของพรรค Just for u ดูแลภาพรวมและการตัดสินใจหลักของทีมทั้งหมด',
-      head: 'หัวหน้าแต่ละฝ่ายที่ลงมือทำงานจริง ขับเคลื่อนนโยบายลงสู่สนาม',
-      member: 'สมาชิกพรรค Just for u ที่ร่วมลงแรงขับเคลื่อนนโยบายไปด้วยกัน',
+      lead: 'ประธาน 1 คน และรองประธาน 2 คน ทีมนำของพรรค Just for u',
+      member: 'สมาชิกพรรค 17 คน ที่ร่วมลงแรงขับเคลื่อนนโยบายไปด้วยกัน',
     };
 
     const rail    = document.getElementById('csRail');
